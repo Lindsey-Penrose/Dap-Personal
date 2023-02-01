@@ -3,7 +3,7 @@
 ## Jupyter Notebooks
 
 - Know what Jupyter Notebooks are
-- How Install and start up Jupyter Notebooks
+- How to Install and start up Jupyter Notebooks
 - Know how to use Jupyter Notebooks inside of VS Code
 - Read the resources on beautifying Jupyter Notebooks
 
