@@ -74,7 +74,16 @@ Homework is to be committed and pushed to your `homework` repo on GitHub under t
 
 - Watch this video to learn more about Markdown: [Markdown Crash Course](https://www.youtube.com/watch?v=HUBNt18RFbo)
 
-- In your homework repo online on GitHub, click the Green Button that says "Add a README"
+<br>
+
+### Git & GitHub Homework:-
+
+- Create 3 repos online -- `Homework`, `Activities`, `Capstone`
+- Clone these 3 repos down to you local machine inside of your `savvycoders` folder
+
+<br>
+
+- In your homework repo online on GitHub, click the Green Button that says `Add a README`
 - Delete all of the text currently populating the page
 - In the README file write your name in a large font
 - Write some sub-heading about yourself in a smaller font
@@ -83,17 +92,16 @@ Homework is to be committed and pushed to your `homework` repo on GitHub under t
 - Add an image that you feel inspires you for this cohort
 - Write a short paragraph explaining something about your image
 
-<br>
+When done commit the new file by clicking the green `Commit new file` button.
 
-When done commit the new file by clicking the green "Commit new file" button.
-
-Remember to "pull down" these changes to your homework repo on your local machine
+Remember to `pull down` these changes to your homework repo on your local machine
 
 <br>
 
-### **Jupyter Notebook homework:-**
+### **VS Code / Jupyter Notebook homework:-**
 
-- Use a Jupyter Notebook file for this work
+- Open VS Code in your `Homework` repo and create a file for `week2` homework
+- Use a Jupyter Notebook file for this work -- i.e. this file has to have a `.ipynb` extension
 - Answer the following questions in a MarkDown cell
   - What kind of language is Python considered?
   - What’s a natural language?
@@ -107,9 +115,17 @@ Remember to "pull down" these changes to your homework repo on your local machin
 
 - For the above section, beautify your Markdown a little by using bullet points or numbers etc.
 
-- Next, use a code cell to write a basic Python program that prints a greeting to the console.
+- Next, use a code cell to write a basic Python program that prints a greeting like "Hello World!" to the console.
 
-- When done, remember to save your work to your repo online.
+- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
+
+<br>
+
+### Jira Homework:-
+
+- Create a Jira ticket with your Homework Repo URL to notify us your homework is ready for review
+
+- Here is the link to that Jira board where you should create the ticket... <https://scfsteam1.atlassian.net/jira/software/projects/SDAP/boards/94>
 
 <br>
 
@@ -118,6 +134,6 @@ Remember to "pull down" these changes to your homework repo on your local machin
 When homework has been completed, do the following...
 
 - Make sure your homework file is well named
-- Add the homework to your Homework folder
-- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
+- Add the homework to your Homework repo
+- Save your homework to GitHub online
 - Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review
