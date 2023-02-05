@@ -6,7 +6,7 @@ Once these activities are complete, please copy all the worksheets into one Exce
 
 <br>
 
-## Activity 1: Student Roster Spreadsheet
+## Question 1: Student Roster Spreadsheet
 
 - Add a worksheet called "Roster" to a new Excel workbook called "YourName_Homework.xlsx"
 - Add column titles:
@@ -34,7 +34,7 @@ Once these activities are complete, please copy all the worksheets into one Exce
 
 <br>
 
-## Activity 2: Credit Card Debt table and chart
+## Question 2: Credit Card Debt table and chart
 
 - Create another worksheet and name it "Credit Card Debt"
 - Add the title: Credit Card Debt
@@ -59,7 +59,7 @@ Once these activities are complete, please copy all the worksheets into one Exce
 
 <br>
 
-## Activity 3: Payroll Homework sheet
+## Question 3: Payroll Homework sheet
 
 On the `Excel_Practice_Student.xlsx` spreadsheet, look at the "Homework Instructions" tab and complete the `Payroll` sheet.The instructions are repeated here:-
 
@@ -83,7 +83,7 @@ On the `Excel_Practice_Student.xlsx` spreadsheet, look at the "Homework Instruct
 
 <br>
 
-## Activity 4: Pivot Table Homework
+## Question 4: Pivot Table Homework
 
 On the `PivotTable_exercise.xlsx` spreadsheet, look at the "Homework Instructions" tab and complete the activities. The instructions are repeated here:-
 
@@ -101,7 +101,7 @@ On the `PivotTable_exercise.xlsx` spreadsheet, look at the "Homework Instruction
 
 <br>
 
-## Activity 5: Pivot Chart Homework
+## Question 5: Pivot Chart Homework
 
 On the `SalesData_exercise.xlsx` spreadsheet, look at the "Homework Instructions" tab and complete the activities. The instructions are repeated here:-
 
