@@ -26,13 +26,13 @@
 - How to return data from a function
 - Understand the use of Lambda Functions
 
-### Intro to Python Arrays and Numpy Arrays
+### Intro to Python Arrays and NumPy Arrays
 
 - Understand thew basics of Python Arrays
 - Know what NumPy is
 - Understand the difference between Python and NumPy Arrays
-- Understand the difference between Numpy Arrays and Python Lists
-- Demonstrate understanding of basic types and usage of Numpy Arrays in data analytics
+- Understand the difference between NumPy Arrays and Python Lists
+- Demonstrate understanding of basic types and usage of NumPy Arrays in data analytics
 - Understanding the concepts of ...
         - Concatenation
         - Sorting
@@ -75,7 +75,7 @@ In the [Week 4 - Resources Section](./resources) is a homeowrk files to be compl
 
 <br>
 
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week03` folder created above.
+Homework is to be committed and pushed to your `homework` repo on GitHub under the `week04` folder created above.
 
 <br>
 
