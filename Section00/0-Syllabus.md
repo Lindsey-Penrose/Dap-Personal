@@ -15,14 +15,13 @@ Justin T.
 #### Instructors: -
 
 - John Unger
-- David Rodriguez
+- James-Lee Meredith
+- Holly Robinson
 - Johan Bester
 
 #### Teaching Assistance (TA's): -
 
-- Holly Robunson
-- Jimmy Dailey
-- James-Lee Meredith
+- Danielle Snyder
 
 You can contact instructors Via SLACK on the [Savvy Coders SLACK channel](savvycoders.slack.com)
 
@@ -76,7 +75,7 @@ The main course curriculum is usually updated in between cohort sessions based o
 
 ## **Evaluation and Graduation Guidelines**
 
-### Students must complete and effectively present a capstone project. Said project will meet the following general requirements:
+### Students must complete and effectively present a capstone project. Said project will meet the following general requirements
 
 - Display an effective approach to the project-planning process. This includes Jira boards, etc.
 - Log a sensical, well-organized ‘commit’ history in their GitHub profile
