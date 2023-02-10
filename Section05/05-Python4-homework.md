@@ -6,7 +6,7 @@
 
 <br>
 
-### Python Whiteoarding
+### Python WhiteBoarding
 
 - Understand how to navigate a whiteboarding interview
 - Research and read some more online, on how to navigate technical interviews

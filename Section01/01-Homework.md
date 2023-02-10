@@ -50,7 +50,7 @@ Homework is to be committed and pushed to your `homework` repo on GitHub under t
 - Create a Definition Statement / Question for your DAP Capstone
     I want to build a data analysis that answers the following question about (insert some or other subject here): My question is this ...(insert your question here ...).
 
-- Write a Definition of the Audience / type og personas that might be interested in this analysis.
+- Write a Definition of the Audience / type of personas that might be interested in this analysis.
 
 - What datasets do I need to help me answer the above question for my particular audience?
 
@@ -71,5 +71,6 @@ When homework has been completed, do the following...
 
 - Make sure your homework file is well named
 - Add the homework to your Homework folder
-- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
-- Create a ticket in JIRA to indicate that your Homework is ready for review
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
+- Create a ticket in JIRA to indicate that your Homework is ready for review.
+  - Remember to add your name and 1st letter of your last name in the subject line please.

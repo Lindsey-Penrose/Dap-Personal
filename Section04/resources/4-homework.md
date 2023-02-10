@@ -34,7 +34,7 @@ Use a Python code file for this section:
     - Invoke this function with 2 variables.
     - Invoke this function with 1 variable only.
 
-3. Write a block of code to handle on of the most common Python exception errors. Select one of the common errors from the curriculum section on Python Exception handling. Have your code example has uses the `try`,`except`, `else`, and `finally` components.
+3. Write a block of code to handle one of the most common Python exception errors. Select one of the common errors from the curriculum section on Python Exception handling. Have your code example uses the `try`,`except`, `else`, and `finally` components.
 
 4. Import NumPy, use one of the NumPy methods and create an array with a shape of ... (2, 3, 2). You can use the reshape method -- `.reshape()`
 

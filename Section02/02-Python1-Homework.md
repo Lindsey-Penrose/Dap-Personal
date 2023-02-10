@@ -10,8 +10,8 @@
 1. Understand basics about Data Analytics...
 
     - what Data Analytics is about
-    - what we will be learning in this bootccamp
-    - how and why one would use Python and Jupiter Notebooks for Data Analytics, and for your Capstone projec
+    - what we will be learning in this bootcamp
+    - how and why one would use Python and Jupyter Notebooks for Data Analytics, and for your Capstone project
 
 1. Know what Jupyter Notebooks are
 
@@ -19,9 +19,9 @@
     - how to use Jupyter Notebooks inside of VS Code
     - read the resources on beautifying Jupyter Notebooks
 
-1. Know what type of programing language the Python language is
+1. Know what type of programming language the Python language is
 1. Know how to install Python
-1. Know how to start coding Pythine
+1. Know how to start coding Python
 
     - how to create Python files in VS Code
     - how to write Python code inside a Jupyter Notebook
@@ -117,7 +117,7 @@ Remember to `pull down` these changes to your homework repo on your local machin
 
 - Next, use a code cell to write a basic Python program that prints a greeting like "Hello World!" to the console.
 
-- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 
 <br>
 

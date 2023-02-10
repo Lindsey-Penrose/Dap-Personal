@@ -8,7 +8,7 @@
 
 Understand the following aspects of the Python language
 
-### Python Basics -- Variables, Operands, and Data Types
+### Python Basics -- Variables, Operators, and Data Types
 
 - Understand creating and using Variables, and Global Variables
 - Understand Python reserved words, and the different data types
@@ -76,5 +76,5 @@ When all the week #3 homework has been completed, do the following...
 
 - Make sure your homework file is well named
 - Add the homework to your Homework folder
-- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review

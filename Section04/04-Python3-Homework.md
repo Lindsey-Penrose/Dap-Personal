@@ -11,7 +11,7 @@
 - What are modules?
 - Understand the basic difference Between Modules, Packages, Libraries, and Frameworks
 - Understand and practice importing and using modules
-- recognize the use-cases for the modules we'll employ in this cohort: DateTime, Math, Random, Pandas, NumPy, Matplotlib, and BeautifulSoup
+- Recognize the use-cases for the modules we'll employ in this cohort: DateTime, Math, Random, Pandas, NumPy, Matplotlib, and BeautifulSoup
 - Understand how to use modules such as "datetime", "math", and "random"
 - Understand the use of Exceptions
 
@@ -19,8 +19,8 @@
 
 - Recognize the use-case for functions
 - Understand how to write the code block of a function
-- Understand the scope, as wel as local and global variables, as used with functions
-- know how to define, and invoke a function
+- Understand the scope, as well as local and global variables, as used with functions
+- Know how to define, and invoke a function
 - Understand how to pass parameters into a function
 - How to define and use default argument
 - How to return data from a function
@@ -89,5 +89,5 @@ When all the week #4 homework has been completed, do the following...
 
 - Make sure your homework file is well named
 - Add the homework to your Homework folder
-- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review
