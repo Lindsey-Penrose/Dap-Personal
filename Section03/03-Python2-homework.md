@@ -54,11 +54,11 @@ Understand the following aspects of the Python language
 
 Inside your `homework` repo, create a `week03` folder for any specific non-capstone homework assignments from the past week.
 
-In the [Week 3 - Resources Section](./resources) are 3x homeowrk files to be completed this week.
+In the [Week 3 - Resources Section](resources) are 3x homeowrk files to be completed this week.
 
-- [3.1-homework.md](./resources/3.1-homework.md) - Python Datatypes
-- [3.2-homework.md](./resources/3.2-homework.md) - Complex Python data Types
-- [3.3-homework.md](./resources/3.3-homework.md) - Python Flow Control
+- [3.1-homework.md](resources/3.1-homework.md) - Python Datatypes
+- [3.2-homework.md](resources/3.2-homework.md) - Complex Python data Types
+- [3.3-homework.md](resources/3.3-homework.md) - Python Flow Control
 
 <br>
 

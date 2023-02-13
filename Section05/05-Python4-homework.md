@@ -8,7 +8,7 @@
 
 ### Python WhiteBoarding
 
-- Understand how to navigate a whiteboarding interview
+- Understand how to navigate a whiteBoarding interview
 - Research and read some more online, on how to navigate technical interviews
 
 ## Python Intro to Pandas
@@ -49,7 +49,7 @@
 
 Inside your `homework` repo, you might want to create a `week05` folder for any specific non-capstone homework assignments from the past week.
 
-In the [Week 5 - Resources Section](./resources) is a homework files to be completed this week.
+In the [Week 5 - Resources Section](resources) is a homework files to be completed this week.
 
 - [5-homework.md](resources/5-homework.md)
 

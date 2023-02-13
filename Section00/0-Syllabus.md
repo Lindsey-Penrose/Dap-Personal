@@ -12,17 +12,6 @@ Justin T.
 
 <br>
 
-#### Instructors: -
-
-- John Unger
-- James-Lee Meredith
-- Holly Robinson
-- Johan Bester
-
-#### Teaching Assistance (TA's): -
-
-- Danielle Snyder
-
 You can contact instructors Via SLACK on the [Savvy Coders SLACK channel](savvycoders.slack.com)
 
 <br>
