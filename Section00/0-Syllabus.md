@@ -6,12 +6,6 @@
 
 ### Instructor Team
 
-Matt Thomas
-Stephanie Grimshaw
-Justin T.
-
-<br>
-
 You can contact instructors Via SLACK on the [Savvy Coders SLACK channel](savvycoders.slack.com)
 
 <br>
