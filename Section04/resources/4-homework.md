@@ -11,6 +11,7 @@ Use a MarkDown file for this section:
 1. What does one need to do to use a module?
 1. Name a Module (not the DateTime Nodule) we looked at and write a line or 2 of code as an example using this module.
 1. What is a benefit of using Exception handling?
+1. what are the 4 components used for Python Exception Handling?
 1. NumPy arrays are like what Python data type?
 1. What is one of the main benefits of using NumPy arrays.
 1. What is one of the main requirements about the 'dtype' of NumPy arrays?
@@ -33,13 +34,17 @@ Use a Python code file for this section:
     - Invoke this function with 2 variables.
     - Invoke this function with 1 variable only.
 
-3. Import NumPy, use one of the NumPy methods and create an array with a shape of ... (2, 3, 2). You can use the reshape method -- `.reshape()`
+3. Write a block of code to handle one of the most common Python exception errors. Select one of the common errors from the curriculum section on Python Exception handling. Have your code example uses the `try`,`except`, `else`, and `finally` components.
 
-4. Use NumPy `.linspace()` to create an array with 6 linearly spaced values between 0 and 20
+4. Import NumPy, use one of the NumPy methods and create an array with a shape of ... (2, 3, 2). You can use the reshape method -- `.reshape()`
 
-5. Make a Deep Copy of the above array you created.
+5. Use NumPy `.linspace()` to create an array with 6 linearly spaced values between 0 and 20
 
-6. What are 2 reasons we use NumPy arrays over Python Lists
+6. Make a Deep Copy of the above array you created in point #5 above.
+
+7. Using NumPy, 'broadcast' the multiplication of the following 2 arrays below to a 2-D array using the `newaxis` parameter ...
+    - [0.71, 0.1, 0.24, 0.3]
+    - [0.8, 0.59, 1.0, 1.11]
 
 <br>
 
