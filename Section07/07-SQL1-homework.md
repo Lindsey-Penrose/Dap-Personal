@@ -4,37 +4,109 @@
 
 ## 1. Goal: Mastery of these Knowledge Skills
 
-<br>
+1. Create databases and database objects
+1. Insert data
+1. Import text files into tables
+1. Query tables
 
 ### Create a new SQL database
 
 1. Using the tool of your choice create a new sqlite database
+    1. This repo uses a database named Section07.sqlite
 
 ### Import data from csv files
 
-1. Pull the sample data from the repo
-1. Copy the files to the directory where your
+1. The sample data is in the resources folder of this section.
+1. Copy the files to the directory where you are working with sqlite
 1. Import the following tables:
-    1. plan information sample.txt
-    1. beneficiary cost file sample.txt
-    1. basic drugs formulary file.txt
-    1. product package ndc.csv
-    1. plan information zip.csv
+    1. departments.csv
+    1. grades.csv
+    1. students.csv
+1. Inspect the subjects.psv file in vscode
+    1. see if you can spot what is different about this file
+    1. import subject.csv
+1. If you are using DB Browser then make sure that you write your changes
 
-### Use SQL to create key column and map relationships
 
-1. Our sample data uses a three column primary key let's simplify that by creating a new primary key in the plan information table.
-1. The plan information table can be normalized
-    1. Write a select statement for each part of the table that represents a normalized record-set
-    1. Use your select statements to populate two new tables
-1. Translate the three part key to the new id column for:
-    1. beneficiary cost
+### Optional - inserting data manually
 
-<br>
+If you performed the imports above then you **DO NOT** need to do anything in this section. These exercises and data are here if you want to practice the operations from the first SQL session. 
+
+1. Using the data in the following md tables to add records to your new database
+	- feel free to use the data view tab in DB Browser
+	- for extra practice try writing insert statements
+	- for those of you who want to experiment, try creating a csv file and use the import function to add these records
+### Inserting Data
+The following is some sample data for creating your insert commands or performing IDE based inserts. (This is the same data that is included in the text files.)
+### Subjects
+
+| SubjectId  | SubjectName | DepartmentID |
+| ---------- | ----------- | ------------ |
+| 1 | Python                        | 1 |
+| 2 | Tableau						| 1 |
+| 3 | Painting						| 2 |
+| 4 | Spanish for travelers			| 3 |
+| 5 | Spanish 200					| 3 |
+| 6 | NASA during the Shuttle Era	| 4 |
+| 7 | Chemistry						| 5 |
+| 8 | Biology						| 5 |
+| 9 | Jazz							| 6 |
+|10 | Independant Study				| 7 |
 
 ---
 
-<br>
+### Students
+
+| StudentId | StudentName |
+| --------- | ----------- |
+| 1         | Sarah       |
+| 2         | Maria       |
+| 3         | Brandon     |
+| 4         | Stephen     |
+| 5         | Ronnie      |
+| 6         | Matthew     |
+| 7         | Mariah      |
+| 8         | Ray         |
+| 9         | Brandi      |
+| 10        | Hunter      |
+| 11        | Sophia      |
+
+---
+
+### Grades
+
+| SubjectId | StudentId | Grade |
+| --------- | --------- | ----- |
+| 1         | 1         | 85    |
+| 3         | 1         | 90    |
+| 6         | 1         | 78    |
+| 2         | 2         | 99    |
+| 4         | 2         | 87    |
+| 7         | 2         | 77    |
+|           |           |       |
+...
+
+There would be many more records to enter here but I think everyone is ready to move on.
+In fact, no one enters data in this way other than DBAs or developers. Business users would use an application to enter and query data, and data analysts usually import their data sets as you did at the start of this assignment.
+
+---
+### Query your data
+
+Try to answer the following questions using the data you imported or inserted:
+- What is a student's average grade
+- What department has the highest average grade
+- What student has the single highest grade
+
+---
+### Some things to ponder
+
+1. How does the data in each of these tables _relate_ to the others?
+2. Does the word intersection mean anything in this context?
+3. Why doesn't the Grades table have a primary key
+	1. What makes this table special?
+	2. Could / Should it have a primary key
+
+
 
 ## 2. Goal: Capstone Checklist Points
 
@@ -42,12 +114,9 @@
 
 In this section we will list weekly goals for you to achieve as you work toward preparing and completing your Capstone presentation for Demo Day.
 
-<br>
+By now, you should have the question you want to explore in your capstone identified along with a number of candidate data sources. During this week's sessions you will learn the fundamentals of getting this data into a SQL database and creating queries to explore this data.
 
 ---
-
-<br>
-
 ## 3. Homework: This homework is due by next Monday before class
 
 <br>
