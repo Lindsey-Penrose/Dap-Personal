@@ -21,16 +21,15 @@ Creating a Sample Graph in Tableau Public:
 
 <br>
 
-Use a Markdown File for this section:
+Use your Markdown File for this section:
 
 1. Display the image of the graph created in the section above in your Markdown file.
-
-1. Answer the following question in your Markdown File:
+1.  Answer the following question in your Markdown File:
     - The company you are making this graph for is upset with the sales performance of each of these three sub-categories, and is considering discontinuing the manufacture of all three sub-categories of products. Based on the quarterly profits data constructed in your graph, should the company discontinue **ALL THREE** of its product line? Which one(s) should be cancelled, and which should be continued? Why or why not?
 
 <br>
 
-## **Please Complete this Exercise in Tableau Public:**
+## **Please Complete The Following in Tableau Public:**
 
 Creating a Graph using your Capstone Data in Tableau Public:
 
@@ -41,13 +40,15 @@ Creating a Graph using your Capstone Data in Tableau Public:
 
 <br>
 
-Use a Markdown File for this section:
+Use your Markdown File for this section:
 
 1. Display the image of the graph created in the section above in your Markdown file.
+1.  Answer the following question in your Markdown File:
+    - What is the essential question of your Capstone Project, and how does this graph help you answer that question?
 
-1. Answer the following question in your Markdown File:
-    - The company you are making this graph for is upset with the sales performance of each of these three sub-categories, and is considering discontinuing the manufacture of all three sub-categories of products. Based on our quarterly profit data, should the company discontinue **ALL THREE** of it's product line? Which one(s) should be cancelled, and which should be continued? Why or why not?
+<br>
 
+Save the images and answers from the previous sections and ensure it is named 10-Homework.
 
 <br>
 
