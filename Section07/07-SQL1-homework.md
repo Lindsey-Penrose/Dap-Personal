@@ -11,47 +11,47 @@
 
 ### Create a new SQL database
 
-1. Using the tool of your choice create a new sqlite database
+1. Using the tool of your choice, create a new SQLite database
     1. This repo uses a database named Section07.sqlite
 
-### Import data from csv files
+### Import data from CSV files
 
 1. The sample data is in the resources folder of this section.
-1. Copy the files to the directory where you are working with sqlite
+1. Copy the files to the directory where you are working with SQLite
 1. Import the following tables:
     1. departments.csv
     1. grades.csv
     1. students.csv
-1. Inspect the subjects.psv file in vscode
+1. Inspect the subjects.psv file in VS Code
     1. see if you can spot what is different about this file
     1. import subject.csv
-1. If you are using DB Browser then make sure that you write your changes
+1. If you are using DB Browser, then make sure that you write your changes
 
 
 ### Optional - inserting data manually
 
-If you performed the imports above then you **DO NOT** need to do anything in this section. These exercises and data are here if you want to practice the operations from the first SQL session. 
+If you performed the above imports, you **DO NOT** need to do anything in this section. These exercises and data are here if you want to practice the operations from the first SQL session. 
 
-1. Using the data in the following md tables to add records to your new database
-	- feel free to use the data view tab in DB Browser
-	- for extra practice try writing insert statements
-	- for those of you who want to experiment, try creating a csv file and use the import function to add these records
+1. Using the data in the following tables to add records to your new database
+    - feel free to use the data view tab in DB Browser
+    - for extra practice, try writing insert statements
+    - for those of you who want to experiment, try creating a CSV file and use the import function to add these records
 ### Inserting Data
-The following is some sample data for creating your insert commands or performing IDE based inserts. (This is the same data that is included in the text files.)
+The following is sample data for creating insert commands or performing IDE-based inserts. (This is the same data included in the text files.)
 ### Subjects
 
 | SubjectId  | SubjectName | DepartmentID |
 | ---------- | ----------- | ------------ |
 | 1 | Python                        | 1 |
-| 2 | Tableau						| 1 |
-| 3 | Painting						| 2 |
-| 4 | Spanish for travelers			| 3 |
-| 5 | Spanish 200					| 3 |
-| 6 | NASA during the Shuttle Era	| 4 |
-| 7 | Chemistry						| 5 |
-| 8 | Biology						| 5 |
-| 9 | Jazz							| 6 |
-|10 | Independant Study				| 7 |
+| 2 | Tableau                       | 1 |
+| 3 | Painting                      | 2 |
+| 4 | Spanish for travelers         | 3 |
+| 5 | Spanish 200                   | 3 |
+| 6 | NASA during the Shuttle Era   | 4 |
+| 7 | Chemistry                     | 5 |
+| 8 | Biology                       | 5 |
+| 9 | Jazz                          | 6 |
+|10 | Independant Study             | 7 |
 
 ---
 
@@ -86,8 +86,8 @@ The following is some sample data for creating your insert commands or performin
 |           |           |       |
 ...
 
-There would be many more records to enter here but I think everyone is ready to move on.
-In fact, no one enters data in this way other than DBAs or developers. Business users would use an application to enter and query data, and data analysts usually import their data sets as you did at the start of this assignment.
+There would be many more records to enter here, but everyone is ready to move on.
+No one enters data in this way other than DBAs or developers. Business users would use an application to enter and query data, and data analysts usually import their data sets as you did at the start of this assignment.
 
 ---
 ### Query your data
@@ -103,8 +103,8 @@ Try to answer the following questions using the data you imported or inserted:
 1. How does the data in each of these tables _relate_ to the others?
 2. Does the word intersection mean anything in this context?
 3. Why doesn't the Grades table have a primary key
-	1. What makes this table special?
-	2. Could / Should it have a primary key
+    1. What makes this table unique?
+    2. Could / Should it have a primary key
 
 
 
@@ -112,9 +112,7 @@ Try to answer the following questions using the data you imported or inserted:
 
 <br>
 
-In this section we will list weekly goals for you to achieve as you work toward preparing and completing your Capstone presentation for Demo Day.
-
-By now, you should have the question you want to explore in your capstone identified along with a number of candidate data sources. During this week's sessions you will learn the fundamentals of getting this data into a SQL database and creating queries to explore this data.
+By now, you should have identified the question you want to explore in your capstone, along with several candidate data sources. During this week's sessions, you will learn the fundamentals of getting this data into a SQL database and creating queries to explore this data.
 
 ---
 ## 3. Homework: This homework is due by next Monday before class
@@ -123,15 +121,19 @@ By now, you should have the question you want to explore in your capstone identi
 
 Inside your `homework` repo, you might want to create a `week07` folder for any specific non-capstone homework assignments from the past week.
 
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week07` folder created above.
+Homework must be committed and pushed to your `homework` repo on GitHub under the `week07` folder created above.
+
+Copy your SQLite database file containing the results of your work on the student records sample database to your week07 folder. Also, include your as *.sql files with your data transformation queries or your saved tabs from DB Browser in a project file. 
+
+Please include comments in your query files with any questions or information that can help the instructors gauge your progress and understanding. 
 
 <br>
 
 ## When done with homework
 
-When homework has been completed, do the following...
+Once finished with your homework, do the following:
 
 - Make sure your homework file is well named
 - Add the homework to your Homework folder
 - Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
-- Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review
+- Create a JIRA ticket with your homework repo URL to indicate that your homework is ready for review
