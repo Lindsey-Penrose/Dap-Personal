@@ -13,7 +13,9 @@
 ## 2. Goal: Capstone Checklist Points
 
 <br>
-We are about to embark on data visualization and presentation. Your data should be clean, and with human friendly values in all columns by this point in the course. If not, then make sure you are opening tickets to request help or reaching out via slack to the TA's and Instructors. 
+We are about to embark on data visualization and presentation. By the end of this week, your data should be clean, and with human friendly values in all columns you wish to present. If not, then make sure you are opening tickets to request help or reaching out via slack to the TAs and Instructors. 
+
+The third session this week will be an opportunity for you to work on the data for your capstone and ask questions. We will be sharing our desktops and collaborating on data wrangling solutions. 
 
 <br>
 
@@ -27,6 +29,8 @@ Inside your `homework` repo, you might want to create a `week08` folder for any 
 Homework is to be committed and pushed to your `homework` repo on GitHub under the `week08` folder created above.
 
 In your week08 folder save your capstone SQLite database along with any python scripts or sql queries you have written to conform your data to meet your analytical needs. Your sql queries can be shared as views in your SQLite database or as saved tabs in a DB Browser project file. 
+
+Include a Markdown document to provide the TAs and instructors with your plans for presenting your capstone and what you have learned from your data so far. 
 
 <br>
 
