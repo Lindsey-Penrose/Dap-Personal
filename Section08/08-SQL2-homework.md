@@ -4,46 +4,22 @@
 
 ## 1. Goal: Mastery of these Knowledge Skills
 
-<br>
-
-### Use Lucid Chart to Draw a database diagram
-
-1. Create a free Lucid Chart Account
-1. Run the Lucid Chart ERD query against your database
-1. Import your database schema to Lucid Chart
-1. Connect the tables
-1. Export your ERD as a PDF and sumbit it as your assignment
-
-### Create mapping tables to describe your data
-
-1. Some of our data is represented with ids only. Let's create mapping tables to translate the ids to labels.
-1. There will be a task here for each table - TBD
-
-### Export cleaned data to csv for use in a reporting tool
-
-1. Describe what fact you have learned that you find most interesting
-1. Translate your finding into a SQL select statement that creates a table you can use to build a report
-1. Export your data as a csv file
-1. Re-import your file to a new table to test for any issues that may make your new dataset difficult to work with.
-
-<br>
+1. Import data from a live, real-world data source
+1. Review raw data and recogonize opportunities to make improvements for storage and performance considerations
+1. Identify gaps in your data
+1. Create mapping tables to translate coded values to more human-friendly labels.
 
 ---
-
-<br>
-
 ## 2. Goal: Capstone Checklist Points
 
 <br>
+We are about to embark on data visualization and presentation. By the end of this week, your data should be clean, and with human friendly values in all columns you wish to present. If not, then make sure you are opening tickets to request help or reaching out via slack to the TAs and Instructors. 
 
-In this section we will list weekly goals for you to achieve as you work toward preparing and completing your Capstone presentation for Demo Day.
+The third session this week will be an opportunity for you to work on the data for your capstone and ask questions. We will be sharing our desktops and collaborating on data wrangling solutions. 
 
 <br>
 
 ---
-
-<br>
-
 ## 3. Homework: This homework is due by next Monday before class
 
 <br>
@@ -52,11 +28,15 @@ Inside your `homework` repo, you might want to create a `week08` folder for any 
 
 Homework is to be committed and pushed to your `homework` repo on GitHub under the `week08` folder created above.
 
+In your week08 folder save your capstone SQLite database along with any python scripts or sql queries you have written to conform your data to meet your analytical needs. Your sql queries can be shared as views in your SQLite database or as saved tabs in a DB Browser project file. 
+
+Include a Markdown document to provide the TAs and instructors with your plans for presenting your capstone and what you have learned from your data so far. 
+
 <br>
 
 ## When done with homework
 
-When homework has been completed, do the following...
+Once finished with your homework, do the following:
 
 - Make sure your homework file is well named
 - Add the homework to your Homework folder
