@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="E:/Users/JUnger.NP/Repos/dap-curriculum/Section08/resources/cmspdp.sqlite" readonly="0" foreign_keys="" case_sensitive_like="" temp_store="" wal_autocheckpoint="" synchronous=""/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="2077"/><column_width id="4" width="0"/></tab_structure><tab_browse><current_table name="0,0:"/><default_encoding codec=""/><browse_table_settings/></tab_browse><tab_sql><sql name="SQL 1">create table planInformation (
+	Id INTEGER PRIMARY KEY
+	,contractId char(5)
+	,planId char(3)
+	,segmentId char(3)
+	,contractName TEXT
+	,planName TEXT
+	,formularyId char(8)
+	,premium decimal(12,4)
+	,deductible decimal(12,4)
+	,icl decimal(12,4)
+	,snp decimal(12,4)
+	,pharmacyDataSupressed char(1)
+	)</sql><sql name="SQL 2">insert into planInformation (
+	contractId
+	,planId
+	,segmentId
+	,contractName
+	,planName
+	,formularyId
+	,premium
+	,deductible
+	,icl
+    ,snp
+	,pharmacyDataSupressed
+	)
+select distinct 
+	CONTRACT_ID
+	,PLAN_ID
+	,SEGMENT_ID
+	,CONTRACT_NAME
+	,PLAN_NAME
+	,FORMULARY_ID
+	,PREMIUM
+	,DEDUCTIBLE
+	,ICL
+    ,SNP
+	,PLAN_SUPPRESSED_YN
+	from [zz_planInformation]
+	</sql><sql name="SQL 3">CREATE TABLE planInformationLocation (
+	ID PRIMARY KEY
+	,planId INTEGER NOT NULL
+	,maRegionCode char(2)
+	,pdpRegionCode char(2)
+	,stateCode char(2)
+	,countyCode char(5)
+	,FOREIGN KEY(planId) REFERENCES planInformation(Id)
+	)</sql><sql name="SQL 4">insert into planInformationLocation (
+	planId
+	, maRegionCode
+	, pdpRegionCode
+	, stateCode
+	, countyCode
+	)
+select p.id
+	,ps.MA_REGION_CODE
+	,ps.PDP_REGION_CODE
+	,ps.STATE
+	,ps.COUNTY_CODE
+	from [zz_planInformation] ps
+		inner join planInformation p
+			on ps.CONTRACT_ID = p.contractId
+			and ps.PLAN_ID = p.planId
+			and ps.SEGMENT_ID = p.segmentId</sql><current_tab id="3"/></tab_sql></sqlb_project>
