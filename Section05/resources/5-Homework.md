@@ -13,7 +13,7 @@ Create a file and name it 5-Homework (this should be a Jupyter Notebook file so 
 
 <br>
 
-### **Please Complete this Coding Exercise:-**
+## **Please Complete this Coding Exercise:-**
 
 1. Concatenate these 3 arrays into a new array named 'newArray'...
 
@@ -110,6 +110,6 @@ Create a file and name it 5-Homework (this should be a Jupyter Notebook file so 
 When homework has been completed, do the following...
 
 - Make sure your homework file is well named
-- Add the homework to your Homework folder
-- Use  git add, git commit, and git push to upload your homework changes to GitHub in the cloud
+- Add the homework to your `Homework` folder
+- Use  `git add`, `git commit`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a ticket in Jira to indicate that your Homework is ready for review
