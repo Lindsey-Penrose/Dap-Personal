@@ -1,4 +1,11 @@
 
-- write the final Breakout Qs of 7.3 
-- reformate 7.1 and 7.2 with <p><br></p>
-- reformat images in 7.1 and 7.2 with <img src = "https://dataschool.com/assets/images/how-to-teach-people-sql/innerJoin/innerJoin_3.gif" alt="joingif" width = 75% height="75%" style="display: block; margin: 0 auto"/>
+[x] write the final Breakout Qs of 7.3 
+[x] reformat 7.1 with line break html
+[x] reformat images in 7.1 with <img src = "" alt="" width = 75% height="75%" style="display: block; margin: 0 auto"/>
+[x] reformat 7.2 with line break html
+[x] reformat images in 7.2 with <img src = "" alt="" width = 75% height="75%" style="display: block; margin: 0 auto"/>
+[] Create the new db for the LEFT joins lesson 
+[] write 8.1
+[] write 8.2/SQL Cleaning
+[] put together dataset for SQL Cleaning Exercise.  
+[] Write HW for section 07
