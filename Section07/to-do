@@ -4,7 +4,7 @@
 [x] reformat images in 7.1 with <img src = "" alt="" width = 75% height="75%" style="display: block; margin: 0 auto"/>
 [x] reformat 7.2 with line break html
 [x] reformat images in 7.2 with <img src = "" alt="" width = 75% height="75%" style="display: block; margin: 0 auto"/>
-[] Create the new db for the LEFT joins lesson 
+[x] Create the new db for the LEFT joins lesson 
 [] write 8.1
 [] write 8.2/SQL Cleaning
 [] put together dataset for SQL Cleaning Exercise.  
