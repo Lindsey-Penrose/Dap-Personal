@@ -2,7 +2,15 @@
 
 We will use the following spreadsheet in the activities folder to learn more about Excel ... `Excel_Practice_Student.xlsx`
 
-> **NOTE**: This spreadsheet has 3 tabs at the bottom of the screen, and the data is wide so scroll to the right to see all the content on each sheet.
+> **NOTE**: This spreadsheet has 5 tabs at the bottom of the screen, and the data is wide so scroll to the right to see all the content on each sheet.
+
+<br>
+
+## 0. Upload Excel file to OneDrive (optional)
+If using Microsoft Office Online, you'll need to the following in order to view the spreadsheet:
+1. Login to your account
+2. Access Excel online
+3. Click `Upload` and select the `Excel_Practice_Student.xlsx` file
 
 <br>
 
