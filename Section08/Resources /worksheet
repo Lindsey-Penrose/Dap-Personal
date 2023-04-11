@@ -1,0 +1,162 @@
+-- SELECT * FROM dimUser
+
+-- SELECT * FROM factCharge
+
+-- I want to know the make of the cars for each charging transaction. 
+
+
+#1 
+
+-- SELECT b.carMake, Count(*) as numCharges, ROUND(SUM(chargeTimeHrs),2) as 'timeCharging'
+-- FROM factCharge a 
+-- INNER JOIN dimUser b 
+-- ON a.userId = b.userId
+-- GROUP BY b.carMake
+-- ORDER BY 3 desc
+2. 
+
+-- SELECT  b.typeFacility, count(a.stationId) as numStation
+-- FROM factCharge a 
+-- INNER JOIN dimFacility b 
+-- ON a.facilityID = b.FacilityKey
+-- GROUP BY b.typeFacility
+-- ORDER BY 2
+
+-- SELECT dimUser.appPlatform, COUNT(*)
+-- FROM factCharge
+-- INNER JOIN dimUser 
+-- ON factCharge.userID = dimUser.userID
+-- GROUP BY dimUser.appPlatform
+-- ORDER BY 2 DESC
+
+
+-- ALTER TABLE factCharge
+-- ADD COLUMN carKey INT
+
+-- UPDATE factCharge set  carKey = NULL
+
+-- SELECT a.userid, b.carID
+-- FROM factCharge a
+-- INNER JOIN dimUser b
+-- ON a.userID = b.userID
+-- order by a.userId
+
+-- ALTER TABLE factCharge 
+-- DROP COLUMN carKey
+
+-- 
+-- SELECT userid, carKey
+-- from factCharge
+
+
+
+-- SELECT DISTINCT fc.userId, dc.carMake,  dc.carModel
+-- FROM factCharge fc
+-- INNER JOIN dimUser du ON fc.userId = du.userId 
+-- LEFT JOIN dimCar dc ON du.carID = dc.carID 
+-- ORDER BY dc.carMake DESC
+
+
+-- SELECT b.carMake,c.dayOfWeek, Count(*) as numCharges, ROUND(SUM(chargeTimeHrs),2) as 'timeCharging'
+-- FROM factCharge a 
+-- INNER JOIN dimUser b ON a.userId = b.userId
+-- INNER JOIN dimDay c ON a.dayID = dateKey
+-- WHERE c.dayofWeek = 'Thursday'
+-- GROUP BY b.carMake, c.dayOfWeek
+-- ORDER BY 3
+-- 
+-- 
+-- SELECT  b.typeFacility, c.carMake, count(*) as numCharges
+-- FROM factCharge a 
+-- INNER JOIN dimFacility b ON a.facilityID = b.FacilityKey
+-- INNER JOIN dimUser c on a.userId = c.userId
+-- GROUP BY b.typeFacility, c.carMake
+-- ORDER BY 1, 3 DESC
+
+-- a.column1 = b.column2
+
+-- SELECT userId, MIN(chargeTimeHrs)  as 'minTIME' , MAX(chargeTimeHrs) as 'maxTime'
+-- FROM EVCharging
+-- WHERE chargeTimeHrs > 1 
+-- GROUP BY userId
+-- ORDER BY 2,3
+
+-- SELECT * 
+-- from factCharge
+-- LEFT JOIN dimFacility
+-- on factCharge.facilityID = dimFacility.FacilityKey
+-- ORDER BY typeFacility
+-- LIMIT 200;
+
+
+--8.1 left join breakout answer 
+-- SELECT * 
+-- from factCharge
+-- LEFT JOIN dimFacility
+-- on factCharge.facilityID = dimFacility.FacilityKey
+-- ORDER BY typeFacility
+
+--8.1 left join breakout answer 
+
+-- SELECT  DISTINCT factCharge.userId, dimCar.carMake, dimCar.carModel, dimCar.priceEuro * 1.09 as 'priceUSD'
+-- FROM factCharge  
+-- INNER JOIN dimUser on factCharge.userId = dimUser.userId
+-- LEFT JOIN dimCar  ON dimUser.carID = dimCar.carID
+
+
+--8.1 class example for left join 
+-- SELECT DISTINCT fc.userId, dc.carMake,  dc.carModel, dc.bodyStyle
+-- FROM factCharge fc
+-- INNER JOIN dimUser du ON fc.userId = du.userId 
+-- LEFT JOIN dimCar dc ON du.carID = dc.carID 
+
+-- SELECT SUBSTR( dayOfWeek, 1, 3) AS 'String'
+-- from dimDay;
+
+
+-- SELECT TRIM(appplatform, 'i')
+-- from dimUser
+-- WHERE appPlatform = 'ios'
+
+
+SELECT '    SQLite   ' , TRIM('    SQLite   ') as trimmedString;
+
+-- 
+-- SELECT LTRIM('!!!HI', '!'), RTRIM('HI!!!!', '!') as trimmedHI;
+-- 
+-- 
+-- SELECT typefacility, LENGTH(typefacility) as 'lenFacility'
+-- FROM dimFacility
+-- 
+-- 
+-- SELECT SUBSTR(dayOfWeek, (length(dayofWeek)-2))
+-- FROM dimDay
+-- 
+-- 
+-- SELECT Replace('I miss my dog', 'dog', 'cat') as replaceString;
+-- 
+-- SELECT UPPER('This function accepts one parameter. It wil return the supplied string in all upper case letters.') as lowerString, UPPER('SqL RoCks') as upperString; 
+-- 
+-- 
+-- SELECT dayAbbr || 'day' as 'dayofWeek'
+-- FROM dimDay
+-- WHERE dayAbbr = 'Mon';
+
+
+-- select * from dimUser
+
+-- SELECT appPlatform from dimUser Where appPlatform = 'ios'
+-- 
+-- UPDATE dimUser SET appPlatform = 'ios' WHERE AppPlatform = 'Apple'
+-- 
+-- 
+-- 
+-- SELECT distanceHome FROM dimUser WHERE distanceHome IS NULL;
+-- 
+-- UPDATE dimUser SET distanceHome = NULL WHERE distanceHome = 0
+
+-- ALTER TABLE "dimUser"
+-- ADD distancetoWork TEXT;
+-- 
+-- ALTER TABLE "dimUser"
+-- DROP COLUMN "distancetoWork";
