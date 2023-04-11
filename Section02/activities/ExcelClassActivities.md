@@ -7,10 +7,12 @@ We will use the following spreadsheet in the activities folder to learn more abo
 <br>
 
 ## 0. Upload Excel file to OneDrive (optional)
-If using Microsoft Office Online, you'll need to the following in order to view the spreadsheet:
+If using Microsoft Office Online, you'll need to complete the following in order to view the spreadsheets:
 1. Login to your account
 2. Access Excel online
 3. Click `Upload` and select the `Excel_Practice_Student.xlsx` file
+
+NOTE: this steps must be repeated for the different spreadsheets we'll be working with.
 
 <br>
 
