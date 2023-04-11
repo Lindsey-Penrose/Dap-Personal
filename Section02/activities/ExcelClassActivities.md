@@ -103,7 +103,7 @@ We will work on the Expenses tab. There is also a tab with the instructions for 
 
 1. Once you bring up your spreadsheet, open the Expenses sheet tab and note that one of the column headings is blank
 
-    - we will not be able to create a pivot table which includes all the data on the Expenses sheet if one of the field names that need to be used in our pivot table is blank. Select cell F4 and enter the following heading for the column: 'Tax Code'
+    - we will not be able to create a pivot table which includes all the data on the Expenses sheet if one of the field names that need to be used in our pivot table is blank. Select cell F2 and enter the following heading for the column: 'Tax Code'
 
 2. Insert the data on the Expenses sheet into an `Excel table`.
 
@@ -136,6 +136,7 @@ We will work on the Expenses tab. There is also a tab with the instructions for 
 12. Change the order of the supplier names in column A so that the suppliers are sorted in a descending order (from Z to A).
 
 13. Drill down to the source data that makes up the supplier total for the "IAS Accountants supplier".
+    * Hint: select the "Sum of Tax Inclusive Amount" value for "IAS Accountants"
 
 14. Rename the new sheet as: "IAS"
 
