@@ -71,8 +71,8 @@ Do the following on the "Loans" tab in our `Excel_Practice_Student.xlsx spreadsh
 - Add interest rate
 - Add “12 months”
 - Interest Paid = principle * rate
-- Total loan cost = principle + interest paid
-- Monthly payment = Total Loan Paid / Months
+- Total Loan Cost = principle + interest paid
+- Monthly payment = Total Loan Cost / Months
 - CTRL D to fill down
 - CREATE A BAR CHART FOR THE LOANS
 
@@ -80,7 +80,7 @@ Do the following on the "Loans" tab in our `Excel_Practice_Student.xlsx spreadsh
 
 1. Highlight the information you want to chart
 
-    - Highlight B1:C5
+    - Highlight A1:B5
 
 2. Click [**Insert**] in the ribbon
 3. Bring up chart options
