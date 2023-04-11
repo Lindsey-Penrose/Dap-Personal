@@ -162,10 +162,12 @@ We will work on the Sales data tab. There is a tab with instructions for this ex
 1. Change the sheet name to "Trujiullo"
 1. In the Pivot Fileds panel, select: [**CompanyName**, **ProductName**, **UnitPrice**, **Quantity** and **SubTotal**]
 1. On the spreadsheet select the [**Row Labels**] drop down, remove the "select all" tick, select [**Ana Trujiullo**], press [**Ok**]
+   * NOTE: [**Row Labels**] is not an option on Excel Online. Instead, click on the dropdown on [**Company Name**] and then “Filter” from the dropdown. De-select "Select All", and only select [**Ana Trujiullo**], press [**Ok**].
 1. Make sure table is selected
+   * NOTE: “Pivot Charts” is not an option in Excel Online. For steps 9-14, as long as you’re in the pivot table, you just select [**Insert**] and then “Charts”.
 1. Select [**Insert**]
 1. Select [**Pivot Charts**]
-1. select the chart and pres OK
+1. Select the chart and press OK
 1. Position and size your chart.
 1. Update the table and save the workbook
 
