@@ -67,20 +67,21 @@ Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 
 Do the following on the "Loans" tab in our `Excel_Practice_Student.xlsx spreadsheet`
 
-- Add Principal Amount
-- Add interest rate
-- Add “12 months”
-- Interest Paid = principle * rate
-- Total Loan Cost = principle + interest paid
-- Monthly payment = Total Loan Cost / Months
-- CTRL D to fill down
+- Fill in the values for Loans A-D
+  - Add Principal Amount
+  - Add interest rate
+  - Add “12 months”
+  - Interest Paid = principle * rate
+  - Total Loan Cost = principle + interest paid
+  - Monthly payment = Total Loan Cost / Months
+  - CTRL D to fill down
 - CREATE A BAR CHART FOR THE LOANS
 
 ### Once your data is filled out
 
 1. Highlight the information you want to chart
 
-    - Highlight A1:B5
+    - For example, highlight A1:B5
 
 2. Click [**Insert**] in the ribbon
 3. Bring up chart options
