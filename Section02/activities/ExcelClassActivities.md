@@ -164,7 +164,7 @@ We will work on the Sales data tab. There is a tab with instructions for this ex
 1. On the spreadsheet select the [**Row Labels**] drop down, remove the "select all" tick, select [**Ana Trujiullo**], press [**Ok**]
    * NOTE: [**Row Labels**] is not an option on Excel Online. Instead, click on the dropdown on [**Company Name**] and then “Filter” from the dropdown. De-select "Select All", and only select [**Ana Trujiullo**], press [**Ok**].
 1. Make sure table is selected
-   * NOTE: “Pivot Charts” is not an option in Excel Online. For steps 9-14, as long as you’re in the pivot table, you just select [**Insert**] and then “Charts”.
+   * NOTE: “Pivot Charts” is not an option in Excel Online. For steps 9-14, as long as you’re in the pivot table, you just select [**Insert**] and then “Charts”. ([Excel Online Documentation](https://techcommunity.microsoft.com/t5/excel-blog/insert-pivotchart-is-available-in-excel-for-the-web/ba-p/613671))
 1. Select [**Insert**]
 1. Select [**Pivot Charts**]
 1. Select the chart and press OK
