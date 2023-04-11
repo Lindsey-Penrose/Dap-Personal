@@ -44,19 +44,17 @@ Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 1. Adjust the cells to read all text
 2. Format hourly wage in dollars and decimals
 3. Add cells to get the pay calculated
-4. Calculate MAX
-5. Calculate MIN
-6. Calculate AVG
-7. Calculate TOTAL
-8. Put your name in C1
-9. INSERT Column to right of Pay (f4) and label it “Overtime Hours”
-10. Calculate overtime hours
-11. IF STATEMENT for f4
-    `=if(d4>40,d4-40,0)`
-12. Add ‘Overtime Bonus’ in G3
-13. Calculate overtime
-    `= .5*f4*c4`
-14. Add ‘Total’ to H3
+4. Put your name in C1
+5. INSERT Column to right of Pay (f3) and label it “Overtime Hours”
+6. Calculate overtime hours
+7. IF STATEMENT for f4 `=if(d4>40,d4-40,0)`
+8. Add ‘Overtime Bonus’ in G3
+9. Calculate overtime `= 1.5*f4*c4`
+10. Add ‘Total’ to H3
+11. Calculate Total
+12. Calculate MAX
+13. Calculate MIN
+14. Calculate AVG
 15. Calculate TOTAL
 
 <br>
