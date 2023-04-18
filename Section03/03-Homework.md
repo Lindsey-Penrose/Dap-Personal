@@ -1,4 +1,4 @@
-# Week 03 Homework and Goals
+# Section 03 Homework and Goals
 
 <br>
 
@@ -32,29 +32,17 @@ Understand the following aspects of the Python language
 
 <br>
 
-## 2. Goal: Capstone Checklist Points
-
-<br>
-
-- Review the "Savvy_DAP_CapstoneGuidelines_2202-10-18.pdf" document in Section 00 of the curriculum.
-
-- Remember the Capstone homework Stephanie assigned in Week 1,that is due by Week 4. When done create a Jira ticket with a link to your Capstone Repo, for review
-
-- Download your Datasets and save to a repo on GitHub
-
-<br>
-
 ---
 
 <br>
 
-## 3. Homework: This homework is due by next Monday before class
+## 2. Homework: This homework is due by next Monday before class
 
 <br>
 
-Inside your `homework` repo, create a `week03` folder for any specific non-capstone homework assignments from the past week.
+Inside your `homework` repo, create a `section03` folder for any specific non-capstone homework assignments from the past week.
 
-In the [Week 3 - Resources Section](resources) are 3x homeowrk files to be completed this week.
+In the [Section 3 - Resources Section](resources) are 3x homeowrk files to be completed this week.
 
 - [3.1-homework.md](resources/3.1-homework.md) - Python Datatypes
 - [3.2-homework.md](resources/3.2-homework.md) - Complex Python data Types
@@ -62,7 +50,7 @@ In the [Week 3 - Resources Section](resources) are 3x homeowrk files to be compl
 
 <br>
 
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week03` folder created above.
+Homework is to be committed and pushed to your `homework` repo on GitHub under the `section03` folder created above.
 
 <br>
 
