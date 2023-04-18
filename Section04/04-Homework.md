@@ -67,15 +67,15 @@
 
 <br>
 
-Inside your `homework` repo, you might want to create a `week04` folder for any specific non-capstone homework assignments from the past week.
+Inside your `homework` repo, you might want to create a `section04` folder for any specific non-capstone homework assignments from the past week.
 
-In the [Week 4 - Resources Section](resources) is a homeowrk files to be completed this week.
+In the [Section 4 - Resources Section](resources) is a homeowrk files to be completed this week.
 
 - [4-homework.md](resources/4-homework.md)
 
 <br>
 
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week04` folder created above.
+Homework is to be committed and pushed to your `homework` repo on GitHub under the `section04` folder created above.
 
 <br>
 
