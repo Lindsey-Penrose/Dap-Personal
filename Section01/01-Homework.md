@@ -61,39 +61,56 @@ Please refer to the Syllabus for Capstone requirements.
 
 <br>
 
-## 3. Homework: This is due to Stephanie by Monday of Week 4
+## Steps for Submitting the Week 1 Homework:
+
+1.  Complete the Week 1 Homework
+
+1.  Run the git commands as discussed in class, using git status before and after each command to make sure your files are correctly prepared to be pushed to GitHub!
+
+    The commands are:
+
+    `git status`
+
+    > **Note:** _Unstaged Files are red and files that are staged are green._
+
+    `git add .`
+
+    `git status`
+
+    > **Note:** _Your files should be stage and show up green now!_
+
+    `git commit -m  "YOUR COMMIT MESSAGE HERE"`
+
+    `git push`
+
+    > **Note:** _Remember what we talked about in
+    > regards to trying to push a branch that has not been created remotely. It may return as an **ERROR!!!** Read the message it returns as it tells you what command to run most of the time to resolve the no upstream branch error._
+
+1.  Go to your Homework repository on GitHub
+
+1.  Create Pull Request to merge the development branch into master
+
+1.  Click on the green Compare & pull request button in the development had recent it pushed message
+
+    > If there is no **compare & pull** request button, watch the video of tonight's class to see how to create a Pull request from the Pull requests tab.
+
+1.  On the page you're redirected to, under Open a pull request make sure that the base dropdown has the `master` or `main` branch selected and that compare dropdown has your `development` branch selected.
+1.  Leave a comment and click **Create pull request**
+1.  On the next page, click **Merge pull request** and then **Confirm merge**
+1.  Go back to the main page of your Homework repository
+1. Copy the URL of that page this should look something like:
+
+    [https://github.com/yourUserName/Homework](https://github.com/yourUserName/Homework)
 
 <br>
 
-Inside your `homework` repo, you might want to create a `section01` folder for any specific non-capstone homework assignments.
-
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `section01` folder created above.
-
-- Create a Definition Statement / Question for your DAP Capstone
-    I want to build a data analysis that answers the following question about (insert some or other subject here): My question is this ...(insert your question here ...).
-
-- Write a Definition of the Audience / type of personas that might be interested in this analysis.
-
-- What datasets do I need to help me answer the above question for my particular audience?
-
-- What other materials could enhance my presentation around this subject? Images, tables, graphics, descriptive information ???
-
-- What research do I need to do to find sources and data for my Capstone?
-  - List resources researched: (links to websites / materials)
-  - Note what you like about each resource and why you chose it
-  - Name other reference sources you want to consult
-
-- Create and provide a link to your SWOT Analysis in your `capstone\documents` folder on GitHub.
-
-<br>
-
-### **Markdown Language Homework:-**
+### Markdown Language Homework:
 
 - Watch this video to learn more about Markdown: [Markdown Crash Course](https://www.youtube.com/watch?v=HUBNt18RFbo)
 
 <br>
 
-### Git & GitHub Homework:-
+### Git & GitHub Homework:
 
 - Create 3 repos online -- `Homework`, `Activities`, `Capstone`
 - Clone these 3 repos down to you local machine inside of your `savvycoders` folder
@@ -115,30 +132,11 @@ Remember to `pull down` these changes to your homework repo on your local machin
 
 <br>
 
-### **VS Code / Jupyter Notebook homework:-**
-
-- Open VS Code in your `Homework` repo and create a file for `week2` homework
-- Use a Jupyter Notebook file for this work -- i.e. this file has to have a `.ipynb` extension
-- Answer the following questions in a MarkDown cell
-  - What kind of language is Python considered?
-  - What’s a natural language?
-  - Is Python a Natural or a Formal language?
-  - What are Algorithms?
-  - Why is Python considered to be a high-level language?
-  - What is a Semantic error?
-  - What is the #1 rule of coding / debugging
-
-- Read about beautifying MarkDown in the "`Enrich your Jupyter Notebook with these tips.pdf`" that is in the "resources" folder of this section.
-
-- For the above section, beautify your Markdown a little by using bullet points or numbers etc.
-
-- Next, use a code cell to write a basic Python program that prints a greeting like "Hello World!" to the console.
-
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 
 <br>
 
-### Jira Homework:-
+### Jira Homework:
 
 - Create a Jira ticket with your Homework Repo URL to notify us your homework is ready for review
 

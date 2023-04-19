@@ -63,9 +63,11 @@
 4. In your own words, Briefly explain Primary Keys and Foreign Keys. 
 5. Using EV Charging, For the folks who charged longer than one hour, show the min and max of the charging time for each user. Your output columns should be `userid`, `minTime`, and `maxTime`. Order this result set by the last two columns respectively. HINT: USE `HAVING`
 
+## When done with homework
 
+When all the week #3 homework has been completed, do the following...
 
-
-
-
-
+- Make sure your homework file is well named
+- Add the homework to your Homework folder
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
+- Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review

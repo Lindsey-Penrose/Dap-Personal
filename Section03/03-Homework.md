@@ -6,6 +6,27 @@
 
 <br>
 
+### VS Code / Jupyter Notebook homework:
+
+- Open VS Code in your `Homework` repo and create a file for `week2` homework
+- Use a Jupyter Notebook file for this work -- i.e. this file has to have a `.ipynb` extension
+- Answer the following questions in a MarkDown cell
+  - What kind of language is Python considered?
+  - What’s a natural language?
+  - Is Python a Natural or a Formal language?
+  - What are Algorithms?
+  - Why is Python considered to be a high-level language?
+  - What is a Semantic error?
+  - What is the #1 rule of coding / debugging
+
+- Read about beautifying MarkDown in the "`Enrich your Jupyter Notebook with these tips.pdf`" that is in the "resources" folder of this section.
+
+- For the above section, beautify your Markdown a little by using bullet points or numbers etc.
+
+- Next, use a code cell to write a basic Python program that prints a greeting like "Hello World!" to the console.
+
+<br>
+
 Understand the following aspects of the Python language
 
 ### Python Basics -- Variables, Operators, and Data Types
@@ -25,12 +46,6 @@ Understand the following aspects of the Python language
 - Understand how to nest statements
 - Understand Loops
 - Understand Break statements
-
-<br>
-
----
-
-<br>
 
 ---
 
