@@ -1,4 +1,4 @@
-# Week 10 Homework and Goals
+# Section 10 Homework and Goals
 
 <br>
 
@@ -48,9 +48,9 @@ In this section we will list weekly goals for you to achieve as you work toward 
 
 <br>
 
-Inside your `homework` repo, you might want to create a `week10` folder for any specific non-capstone homework assignments from the past week.
+Inside your `homework` repo, you might want to create a `section10` folder for any specific non-capstone homework assignments from the past week.
 
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week10` folder created above.
+Homework is to be committed and pushed to your `homework` repo on GitHub under the `section10` folder created above.
 
 <br>
 

@@ -8,7 +8,7 @@
 
 ### VS Code / Jupyter Notebook homework:
 
-- Open VS Code in your `Homework` repo and create a file for `week2` homework
+- Open VS Code in your `Homework` repo and create a file for `section03` homework
 - Use a Jupyter Notebook file for this work -- i.e. this file has to have a `.ipynb` extension
 - Answer the following questions in a MarkDown cell
   - What kind of language is Python considered?

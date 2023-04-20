@@ -48,11 +48,9 @@
 
 <br>
 
-Inside your `homework` repo, you might want to create a `week06` folder for any specific non-capstone homework assignments from the past week.
+Inside your `homework` repo, you might want to create a `section6` folder for any specific non-capstone homework assignments from the past week.
 
 In the [Section 6 - Resources Section](resources) is a homework files to be completed this week.
-
-- [02-ExcelHomework.md](resources/02-ExcelHomework.md)
 
 <br>
 
