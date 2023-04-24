@@ -2,7 +2,17 @@
 
 We will use the following spreadsheet in the activities folder to learn more about Excel ... `Excel_Practice_Student.xlsx`
 
-> **NOTE**: This spreadsheet has 3 tabs at the bottom of the screen, and the data is wide so scroll to the right to see all the content on each sheet.
+> **NOTE**: This spreadsheet has 5 tabs at the bottom of the screen, and the data is wide so scroll to the right to see all the content on each sheet.
+
+<br>
+
+## 0. Upload Excel file to OneDrive (optional)
+If using Microsoft Office Online, you'll need to complete the following in order to view the spreadsheets:
+1. Login to your account
+2. Access Excel online
+3. Click `Upload` and select the `Excel_Practice_Student.xlsx` file
+
+NOTE: this steps must be repeated for the different spreadsheets we'll be working with.
 
 <br>
 
@@ -36,19 +46,17 @@ Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 1. Adjust the cells to read all text
 2. Format hourly wage in dollars and decimals
 3. Add cells to get the pay calculated
-4. Calculate MAX
-5. Calculate MIN
-6. Calculate AVG
-7. Calculate TOTAL
-8. Put your name in C1
-9. INSERT Column to right of Pay (f4) and label it “Overtime Hours”
-10. Calculate overtime hours
-11. IF STATEMENT for f4
-    `=if(d4>40,d4-40,0)`
-12. Add ‘Overtime Bonus’ in G3
-13. Calculate overtime
-    `= .5*f4*c4`
-14. Add ‘Total’ to H3
+4. Put your name in C1
+5. INSERT Column to right of Pay (f3) and label it “Overtime Hours”
+6. Calculate overtime hours
+7. IF STATEMENT for f4 `=if(d4>40,d4-40,0)`
+8. Add ‘Overtime Bonus’ in G3
+9. Calculate overtime `= 1.5*f4*c4`
+10. Add ‘Total’ to H3
+11. Calculate Total
+12. Calculate MAX
+13. Calculate MIN
+14. Calculate AVG
 15. Calculate TOTAL
 
 <br>
@@ -61,20 +69,21 @@ Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 
 Do the following on the "Loans" tab in our `Excel_Practice_Student.xlsx spreadsheet`
 
-- Add Principal Amount
-- Add interest rate
-- Add “12 months”
-- Interest Paid = principle * rate
-- Total loan cost = principle + interest paid
-- Monthly payment = Total Loan Paid / Months
-- CTRL D to fill down
+- Fill in the values for Loans A-D
+  - Add Principal Amount
+  - Add interest rate
+  - Add “12 months”
+  - Interest Paid = principle * rate
+  - Total Loan Cost = principle + interest paid
+  - Monthly payment = Total Loan Cost / Months
+  - CTRL D to fill down
 - CREATE A BAR CHART FOR THE LOANS
 
 ### Once your data is filled out
 
 1. Highlight the information you want to chart
 
-    - Highlight B1:C5
+    - For example, highlight A1:B5
 
 2. Click [**Insert**] in the ribbon
 3. Bring up chart options
@@ -96,7 +105,7 @@ We will work on the Expenses tab. There is also a tab with the instructions for 
 
 1. Once you bring up your spreadsheet, open the Expenses sheet tab and note that one of the column headings is blank
 
-    - we will not be able to create a pivot table which includes all the data on the Expenses sheet if one of the field names that need to be used in our pivot table is blank. Select cell F4 and enter the following heading for the column: 'Tax Code'
+    - we will not be able to create a pivot table which includes all the data on the Expenses sheet if one of the field names that need to be used in our pivot table is blank. Select cell F2 and enter the following heading for the column: 'Tax Code'
 
 2. Insert the data on the Expenses sheet into an `Excel table`.
 
@@ -129,6 +138,7 @@ We will work on the Expenses tab. There is also a tab with the instructions for 
 12. Change the order of the supplier names in column A so that the suppliers are sorted in a descending order (from Z to A).
 
 13. Drill down to the source data that makes up the supplier total for the "IAS Accountants supplier".
+    * Hint: select the "Sum of Tax Inclusive Amount" value for "IAS Accountants"
 
 14. Rename the new sheet as: "IAS"
 
@@ -146,20 +156,22 @@ We will work on the Sales data tab. There is a tab with instructions for this ex
 
 <br>
 
-1. Select all sales data and create a pivot table (Shft + Ctrl + End)
-1. Select [**Insert**]
-1. Select [**PivotTable**]
-1. Table/Range should be picked already
-1. Save as a new Worksheet
-1. Change the sheet name to "Trujiullo"
-1. In the Pivot Fileds panel, select: [**CompanyName**, **ProductName**, **UnitPrice**, **Quantity** and **SubTotal**]
-1. On the spreadsheet select the [**Row Labels**] drop down, remove the "select all" tick, select [**Ana Trujiullo**], press [**Ok**]
-1. Make sure table is selected
-1. Select [**Insert**]
-1. Select [**Pivot Charts**]
-1. select the chart and pres OK
-1. Position and size your chart.
-1. Update the table and save the workbook
+1. Select all sales data and create a pivot table
+2. Select [**Insert**]
+3. Select [**PivotTable**]
+4. Table/Range should be picked already
+5. Save as a new Worksheet
+6. Change the sheet name to "Trujiullo"
+7. In the Pivot Fileds panel, select: [**CompanyName**, **ProductName**, **UnitPrice**, **Quantity** and **SubTotal**]
+8. On the spreadsheet select the [**Row Labels**] drop down, remove the "select all" tick, select [**Ana Trujiullo**], press [**Ok**]
+   * NOTE: [**Row Labels**] is not an option on Excel Online. Instead, click on the dropdown on [**Company Name**] and then “Filter” from the dropdown. De-select "Select All", and only select [**Ana Trujiullo**], press [**Ok**].
+9. Make sure table is selected
+   * NOTE: “Pivot Charts” is not an option in Excel Online. For steps 9-14, as long as you’re in the pivot table, you just select [**Insert**] and then “Charts”. ([Excel Online Documentation](https://techcommunity.microsoft.com/t5/excel-blog/insert-pivotchart-is-available-in-excel-for-the-web/ba-p/613671))
+10. Select [**Insert**]
+11. Select [**Pivot Charts**]
+12. Select the chart and press OK
+13. Position and size your chart.
+14. Update the table and save the workbook
 
 <br>
 
