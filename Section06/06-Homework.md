@@ -1,72 +1,24 @@
-# Section 06 Homework and Goals
+# 6. Python Homework
 
-<br>
+**<ins>Name homework file</ins>**: *Week6-Homework* (this can be a Python file or a Jupyter Notebook file)
 
-## 1. Goal: Mastery of these Knowledge Skills
 
-<br>
+----------------------------------------------------------------------------------------------
 
-### Python Web Data
-
-- Understand how to read and create `CSV` files in Python
-- Understand how to connect Python to the internet using `urllib`
-- Understand how to retrieve `XML` from the internet
-- Understand how to retrieve `JSON` from the internet
-- Understand how to perform web scrapping using the `BeautifulSoup` library
-
-### Python Intro to MatPlotLib
-
-- Know what `Matplotlib` is
-- Know how to Install and Import `Matplotlib`
-- Understand the anatomy of a graph
-- Understand the different types of graphs
-- Understand how to plot a graph
-- Understand how to customize a graph
-
-<br>
-
----
-
-<br>
-
-## 2. Goal: Capstone Checklist Points
-
-<br>
-
-- Use the Python import methods, import some of your datasets.
-- Remember to use copies of your datasets for any work you do to keep your originals safe.
-- Experiment with manipulating the data in your datasets using Python and Pandas.
-- Use Pandas to start cleaning your data -- finding and dealing with nulls and other non-conforming data.
-
-<br>
-
----
-
-<br>
-
-## 3. Homework: This homework is due to the TAs by next Monday before class
-
-<br>
-
-Inside your `homework` repo, you might want to create a `section6` folder for any specific non-capstone homework assignments from the past week.
-
-In the [Section 6 - Resources Section](resources) is a homework files to be completed this week.
-
-<br>
-
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `week06` folder created above.
-
-<br>
-
----
-
-<br>
-
-## When done with homework
-
-When all the week #6 homework has been completed, do the following...
-
-- Make sure your homework file is well named
+#### When done with homework:
+- **Due Date**: The following Monday before class
+- **Reminder**: <ins>Name Homework File</ins>: *Week6-Homework*
 - Add the homework to your Homework repo
-- Save your homework to GitHub online
-- Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
+- Create a JIRA ticket to indicate that your Homework is ready for review:
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 2 Complete)
+    - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
+
+#### Final Note: 
+**<ins>Goal from this past week</ins>**: 
+- Experienced whiteboarding
+- Understanding HTTP, urllib, XML and JSON
+- Introduction to Web Scraping 
+- Become familiar with Matplotlib and how to create visualizations in Python

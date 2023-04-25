@@ -1,82 +1,102 @@
-# Section 03 Homework and Goals
+# 3.1 Homework
+
+#### Data Types
+
+**<ins>Create a Jupyter Notebooks file and name it</ins>**: *Week3-Homework*
+
+<ins>Use markdown formatting for the following questions</ins>: 
+
+1. What is an algorithm?
+2. Variable names may not start with certain characters - name two.
+3. What is a Semantic error?
+4. What is the #1 rule of coding / debugging?
+5. List 5 Python reserved words.
 
 <br>
 
-## 1. Goal: Mastery of these Knowledge Skills
+<ins>Open a code cell in your Jupyter Notebook and write the following code</ins>:
+
+6. Write a multi-line comment with your name, favorite food, and dream job on 3 different lines
+7. Assign 5 different data types to 5 different variables. At least one datatype must be a string  
+    - Print the length of your string
+    - Print the index value of the 4th character in your string
+8. Create a new variable called savvy, and assign it the string with this phrase "Learning Data Analytics and Python is Awesome!"
+    - Return a range of characters that slices the above string from the beginning of  "ing" up to before "and"
+    - Replace "Awesome" with "great" in the string
+    - Test and print the savvy string to see it contains "Python"
+9. Create and assign 3 more variables called name, age and length using the multi-variable  naming method
+    - Format a new string called 'miniBio' using variables in curly brackets to complete this phrase... "Hi my name is (name), I am (tall) and (so) old today."
+    - Print 'miniBio'
+    - Cast and print the age variable to a float
 
 <br>
 
-### VS Code / Jupyter Notebook homework:
-
-- Open VS Code in your `Homework` repo and create a file for `section03` homework
-- Use a Jupyter Notebook file for this work -- i.e. this file has to have a `.ipynb` extension
-- Answer the following questions in a MarkDown cell
-  - What kind of language is Python considered?
-  - What’s a natural language?
-  - Is Python a Natural or a Formal language?
-  - What are Algorithms?
-  - Why is Python considered to be a high-level language?
-  - What is a Semantic error?
-  - What is the #1 rule of coding / debugging
-
-- Read about beautifying MarkDown in the "`Enrich your Jupyter Notebook with these tips.pdf`" that is in the "resources" folder of this section.
-
-- For the above section, beautify your Markdown a little by using bullet points or numbers etc.
-
-- Next, use a code cell to write a basic Python program that prints a greeting like "Hello World!" to the console.
+# 3.2 Homework
 
 <br>
 
-Understand the following aspects of the Python language
-
-### Python Basics -- Variables, Operators, and Data Types
-
-- Understand creating and using Variables, and Global Variables
-- Understand Python reserved words, and the different data types
-- Understand how to work with strings
-- Understand mathematical, comparison, and logical operators
-- Understand the use of Python Lists
-- Understand the use of Python Tuples
-- Understand the use of Python Sets
-- Understand the use of Python Dictionaries
-
-### Python Flow Control
-
-- Understand "if/else",  "And",  "Or" statements
-- Understand how to nest statements
-- Understand Loops
-- Understand Break statements
-
----
+10. Create a list of at least 5 elements of mixed data types
+    - Replace a part of it with something else
+    - Append or insert several more items to the list
+    - Find and print the length of the list
+    - Slice a sub-section of the 1st list, and save it to a different 2nd list
+    - Print the 2nd list
+    - Extend your original list with the 2nd list sliced above
+    - Create a new list called "simList" containing at least 5 elements of the same data type, either string, integer, float, or Boolean
+    - Sort "simList", and print the list
+    - Copy the "simList" list to another 3rd list
+    - Add the 2nd and 3rd lists together into a 4th list
 
 <br>
 
-## 2. Homework: This homework is due by next Monday before class
+11. Create a tuple of about 5 elements
+    - Multiply your tuple by 3 and save it to a new 2nd tuple
+    - Access and print the 12th element from the 2nd tuple
+    - Sort the 2nd tuple and print it
+    - Copy 4 specific elements from your 2nd tuple to a new 3nd tuple
+    - Unpack the 3rd tuple into 4 variables and print these variables
+    - Create a 4th tuple with single item 50 and print this tuple
+    - Add the 2nd and 3rd tuple together into a 5th tuple and print the tuple
 
 <br>
 
-Inside your `homework` repo, create a `section03` folder for any specific non-capstone homework assignments from the past week.
-
-In the [Section 3 - Resources Section](resources) are multiple homework files to be completed this week.
-
-- [3.1-homework.md](resources/3.1-homework.md) - Python Datatypes
-- [3.2-homework.md](resources/3.2-homework.md) - Complex Python data Types
-
-<br>
-
-Homework is to be committed and pushed to your `homework` repo on GitHub under the `section03` folder created above.
-
-<br>
-
----
+12. Create a set of about 3 elements
+    - Add a list of fruits to the above set and print the result
+    - Add a car element to your set
+    - Create a 2nd set with a few odd items
+    - Save the union of 1st set and 2nd set to a 3rd set
+    - Pop an element from the 2nd set, and print the remainder of the set
+    - Clear the 1st set and print the result
+    - Discard an element, and remove another element from the 3rd set
+    - Print the remainder of the 3rd set
 
 <br>
 
-## When done with homework
+13. Create a dictionary with at least 5 values of different data types
+    - Print out 1 value
+    - Replace any one value in your dictionary with your name
+    - Add your favorite color to the dictionary
+    - Add a list, tuple or set to your dictionary
+    - Print a list of the dictionary keys
+    - Print a list of the dictionary values
+    - Copy your 1st dictionary into a 2nd dictionary
+    - Pop an item from the 2nd dictionary, and print the dictionary
+    - Remove all the elements from the 2nd dictionary and print the result
 
-When all the week #3 homework has been completed, do the following...
+<br>
 
-- Make sure your homework file is well named
-- Add the homework to your Homework folder
+#### When done with homework:
+- **Due Date**: The following Monday before class
+- **Reminder**: <ins>Name Homework File</ins>: *Week3-Homework*
+- Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
-- Create a JIRA ticket with your homework repo url, to indicate that your Homework is ready for review
+- Create a JIRA ticket to indicate that your Homework is ready for review:
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 3 Complete)
+    - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
+
+#### Final Note: 
+**<ins>Goals from this past week</ins>**: 
+  - Learn about Python, Jupyter Notebooks and VS Code
+  - Become familiar with Python data types, including complex data types
