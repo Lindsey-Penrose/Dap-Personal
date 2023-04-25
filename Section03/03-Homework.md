@@ -36,7 +36,7 @@
 <br>
 
 10. Create a list of at least 5 elements of mixed data types
-    - Eeplace a part of it with something else
+    - Replace a part of it with something else
     - Append or insert several more items to the list
     - Find and print the length of the list
     - Slice a sub-section of the 1st list, and save it to a different 2nd list
