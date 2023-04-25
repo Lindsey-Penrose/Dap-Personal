@@ -1,8 +1,8 @@
 # Excel Homework
 
-In the Dap-Curriculum, under **/Section02/resources** you’ll find the following homework spreadsheet: **Excel_Practice_Student.xlsx**. You’ll be using this file to answer the following questions listed below. 
+In the Dap-Curriculum, under **/Section02/resources** you’ll find the following homework spreadsheet: **YourName_Week2Homework.xlsx**. You’ll be using this file to answer the following questions listed below. 
 
-**<ins>Name homework file</ins>**: *YourName_Week2Homework.xlsx*
+**<ins>Name homework file</ins>**: *ExcelHomework.xlsx*
 
 <br>
 
@@ -138,7 +138,7 @@ Wal-Mart
 
 #### When done with homework:
 - **Due Date**: The following Monday before class
-- **Reminder**: <ins>Name Homework File</ins>: *YourName_Week2Homework.xlsx*
+- **Reminder**: <ins>Name Homework File</ins>: *ExcelHomework.xlsx*
 - Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
     - *NOTE: You will not be able to view file in VS Code, but once you push it to GitHub, you will be able to pull up the excel file from your homework repository*
