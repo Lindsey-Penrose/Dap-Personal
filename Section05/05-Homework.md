@@ -1,6 +1,6 @@
-# 5. Python Homework
+# Python Homework (NumPy, Pandas)
 
-**<ins>Name homework file</ins>**: *Week5-Homework* (this can be a Python file or a Jupyter Notebook file)
+**Note**: You can create a Python file or a Jupyter Notebook file
 
 <br>
 
@@ -96,12 +96,14 @@
 
 #### When done with homework:
 - **Due Date**: The following Monday before class
-- **Reminder**: <ins>Name Homework File</ins>: *Week5-Homework*
+- Make sure your homework file is well named
 - Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a JIRA ticket to indicate that your Homework is ready for review:
-    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 5 Complete)
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Week # Homework Complete)
     - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
 
 ------------------------------------------------------------------------------------
 
