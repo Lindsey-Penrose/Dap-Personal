@@ -2,63 +2,61 @@
 
 In the Dap-Curriculum, under **/Section02/resources** you’ll find the following homework spreadsheet: **YourName_Week2Homework.xlsx**. You’ll be using this file to answer the following questions listed below. 
 
-**<ins>Name homework file</ins>**: *ExcelHomework.xlsx*
-
 <br>
 
 #### Question 1: Student Roster Spreadsheet
 
 1. <ins>Create a new sheet and name it</ins>: Roster
 2. **In cells B3, C3, D3, and E3**: <ins>Add the following column titles</ins>: 
-Student Name
-Age
-Grade
-Class
+- Student Name
+- Age
+- Grade
+- Class
 3. **In cells B4-B14**: <ins>Add the following student names</ins>: 
-Sarah Ashworth
-Amanda Johnson
-David Cline
-Matthew Roberts
-Sierra Chadwick
-Ronnie Dangerfield
-Thomas Cruise
-Bradley Swickerwrath
-Gracie Smith
-John McDonald
-Raymond James
+- Sarah Ashworth
+- Amanda Johnson
+- David Cline
+- Matthew Roberts
+- Sierra Chadwick
+- Ronnie Dangerfield
+- Thomas Cruise
+- Bradley Swickerwrath
+- Gracie Smith
+- John McDonald
+- Raymond James
 4. **In cells C4-C14**: <ins>Add the following ages</ins>: 
-12
-11
-13
-12
-14
-12
-11
-13
-13
-15
-11
+- 12
+- 11
+- 13
+- 12
+- 14
+- 12
+- 11
+- 13
+- 13
+- 15
+- 11
 5. **In cells D4-D14**: <ins>Add the following grades</ins>: 
-85
-72
-60
-95
-88
-99
-75
-100
-75
-85
-85
+- 85
+- 72
+- 60
+- 95
+- 88
+- 99
+- 75
+- 100
+- 75
+- 85
+- 85
 6. **In cells E4-E14**: <ins>Add the following class value for all cells</ins>: Social Studies
 7. **In cell A1**: <ins>Add the following title</ins>: Semester Grades
 8. **In cells A16-A21**: <ins>Add the following</ins>:
-MIN
-MAX
-AVG
-MODE
-MEDIAN
-COUNT
+- MIN
+- MAX
+- AVG
+- MODE
+- MEDIAN
+- COUNT
 9. **In cells C14-C20 and cells D14-D20**: <ins>Calculate the MIN, MAX, AVG, MODE and MEDIAN for the:</ins> "Age" and "Grade" columns
 10. **In cell B21**: <ins>Calculate COUNT for the:</ins> "Student Name" column
 11. Customize and format to your choosing
@@ -70,31 +68,31 @@ COUNT
 1. <ins>Create another sheet and name it</ins>: Credit Card Debt
 2. **In cell A1**: <ins>Add the title</ins>: Credit Card Debt
 3. **In cells A3-G3**: <ins>Add the following columns</ins>:
-Credit Card
-Balance
-Interest Rate
-Months
-Interest Paid
-Total Loan Amount
-Monthly Payment
+- Credit Card
+- Balance
+- Interest Rate
+- Months
+- Interest Paid
+- Total Loan Amount
+- Monthly Payment
 4. **In cells A4-A8**: <ins>Add the following credit cards</ins>: 
-Discover
-Capital One
-Citi Card
-Target
-Wal-Mart
+- Discover
+- Capital One
+- Citi Card
+- Target
+- Wal-Mart
 5. **In cells B4-B8**: <ins>Add the following balances</ins>:
-2000
-450
-975
-1500
-780
+- 2000
+- 450
+- 975
+- 1500
+- 780
 6. **In cells C4-C8**: <ins>Add the following interest rates</ins>: *(HINT: Use decimal points or select the [%] button)*
-21
-25
-27
-15
-25
+- 21
+- 25
+- 27
+- 15
+- 25
 7. **In cells D4-D8**: <ins>Add the following month value for all cells</ins>: 3
 8. **In cells E4-E8**: Calculate the Interest Paid
     - *HINT: multiply the Balances value for the credit card by the Interest Rate value in order to determine the expected interest on the overall balance (Interest Paid)*
@@ -138,13 +136,17 @@ Wal-Mart
 
 #### When done with homework:
 - **Due Date**: The following Monday before class
-- **Reminder**: <ins>Name Homework File</ins>: *ExcelHomework.xlsx*
+- Make sure your homework file is well named
 - Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
     - *NOTE: You will not be able to view file in VS Code, but once you push it to GitHub, you will be able to pull up the excel file from your homework repository*
 - Create a JIRA ticket to indicate that your Homework is ready for review:
-    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 2 Complete)
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Week # Homework Complete)
     - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
+
+------------------------------------------------------------------------------------
 
 <br>
 
