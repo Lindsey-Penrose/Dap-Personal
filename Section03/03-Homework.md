@@ -1,8 +1,10 @@
-# 3.1 Homework
+# Python Homework (Data Types) 
 
-#### Data Types
+**Note**: You can create a Python file or a Jupyter Notebook file
 
-**<ins>Create a Jupyter Notebooks file and name it</ins>**: *Week3-Homework*
+<br>
+
+#### Data Types:
 
 <ins>Use markdown formatting for the following questions</ins>: 
 
@@ -31,7 +33,7 @@
 
 <br>
 
-# 3.2 Homework
+#### Complex Data Types:
 
 <br>
 
@@ -87,12 +89,16 @@
 
 #### When done with homework:
 - **Due Date**: The following Monday before class
-- **Reminder**: <ins>Name Homework File</ins>: *Week3-Homework*
+- Make sure your homework file is well named
 - Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a JIRA ticket to indicate that your Homework is ready for review:
-    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 3 Complete)
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Week # Homework Complete)
     - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
+
+------------------------------------------------------------------------------------
 
 <br>
 

@@ -1,8 +1,10 @@
-# 4. Python Homework
+# Python Homework (Flow Control, Modules, Functions, Exceptions, NumPy) 
 
-## Flow Control Methods
+**Note**: You can create a Python file or a Jupyter Notebook file
 
-**<ins>Name homework file</ins>**: *Week4-Homework* (this can be a Python file or a Jupyter Notebook file)
+<br> 
+
+#### Flow Control Methods:
 
 1. Create an if statement: if 'age' is greater than or equal to 25, print "Renting a car is more affordable", however if 'age' is less than 25, print "Renting a car is very expensive."
 
@@ -43,11 +45,7 @@
 
 <br>
 
-#### **Please Answer These Questions:**
-
-<br>
-
-**<ins>Use a MarkDown file for this section</ins>**:
+**<ins>Use a MarkDown file to answer the following questions</ins>**:
 
 1. What does one need to do to use a module?
 1. Name a Module (not the DateTime Nodule) we looked at and write a line or 2 of code as an example using this module.
@@ -81,12 +79,16 @@
 
 #### When done with homework:
 - **Due Date**: The following Monday before class
-- **Reminder**: <ins>Name Homework File</ins>: *Week4-Homework*
+- Make sure your homework file is well named
 - Add the homework to your Homework repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
 - Create a JIRA ticket to indicate that your Homework is ready for review:
-    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Homework 4 Complete)
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Week # Homework Complete)
     - <ins> In the "Description" box</ins>: Include GitHub repo url 
+
+<br>
+
+------------------------------------------------------------------------------------
 
 <br>
 
