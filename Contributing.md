@@ -217,4 +217,16 @@ Click the "Merge pull request" and then confirm the you want to complete the mer
 
 The release process should be done by a single designated person at the appointed time before the beginning of the next cohort.   Typically completed by the Project Lead or Project Manager the Monday prior to Orientation day.
 
-The instructions for this process are to be added as time allows.
+Steps on performing a Release (everything in [] is what you click on):
+1. [`# Tags`] --> Located in main dap-curriculum page. To the right of the `Main` drop-down box and `branches` link. 
+2. [`Releases`]
+3. [`Draft a new Release`]
+4. [`Choose a tag`]
+5. Create a new tag --> (**NOTE**: Name the tag based on upcoming/current cohort that it is in reference to)
+    - <ins>Initial Release example name</ins>: "2023-04" 
+    - <ins>Post-Initial Release Example name</ins>: "2023-04.1" 
+6. <ins>Title example name</ins>: "2023-04 Mid-Cohort"
+7. [`Generate Release Notes`]
+8. <ins>The only box that should be checked</ins>: "Set as the latest release"
+9. [`Publish Release`] 
+
