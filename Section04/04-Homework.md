@@ -4,6 +4,24 @@
 
 <br> 
 
+**<ins>Use markdown formatting for the following questions (e.g., bold lettering, bullet points, different font sizes, etc.)</ins>**:
+
+1. What does one need to do to use a module?
+1. Name a Module (not the DateTime Nodule) we looked at and write a line or 2 of code as an example using this module.
+1. What is a benefit of using Exception handling?
+1. what are the 4 components used for Python Exception Handling?
+1. NumPy arrays are like what Python data type?
+1. What is one of the main benefits of using NumPy arrays.
+1. What is one of the main requirements about the 'dtype' of NumPy arrays?
+1. Of the 10 uses of NumPy, name 2.
+1. Name one of the other libraries we'll use with NumPy?
+1. What is the shape of NumPy arrays?
+1. What is a Tensor?
+1. Name a reason why it's better using  NumPy for Data Analysis than using a Python List?
+1. When creating an "empty" array, where do the elements come from?
+
+<br>
+
 #### Flow Control Methods:
 
 1. Create an if statement: if 'age' is greater than or equal to 25, print "Renting a car is more affordable", however if 'age' is less than 25, print "Renting a car is very expensive."
@@ -45,35 +63,18 @@
 
 <br>
 
-**<ins>Use a MarkDown file to answer the following questions</ins>**:
-
-1. What does one need to do to use a module?
-1. Name a Module (not the DateTime Nodule) we looked at and write a line or 2 of code as an example using this module.
-1. What is a benefit of using Exception handling?
-1. what are the 4 components used for Python Exception Handling?
-1. NumPy arrays are like what Python data type?
-1. What is one of the main benefits of using NumPy arrays.
-1. What is one of the main requirements about the 'dtype' of NumPy arrays?
-1. Of the 10 uses of NumPy, name 2.
-1. Name one of the other libraries we'll use with NumPy?
-1. What is the shape of NumPy arrays?
-1. What is a Tensor?
-1. Name a reason why it's better using  NumPy for Data Analysis than using a Python List?
-1. When creating an "empty" array, where do the elements come from?
-
-<br>
 
 **<ins>Use a Python code file for this section</ins>**:
 
-1. Use the DateTime module to get Current Date and Time, and save it to a variable. Then extract just the Full month name form that variable.
+15. Use the DateTime module to get Current Date and Time, and save it to a variable. Then extract just the Full month name form that variable.
 
-2. Write a simple function that takes 2 parameters -- a  first name and a day name.
+16. Write a simple function that takes 2 parameters -- a  first name and a day name.
     - Set a default value for the day name of Sunday.
     - Have the function print out a greeting -- using the parameters -- that says something like "Hi first-name! Happy day-name!". Remember to use the variables in the greeting to replace first-name and day-name.  
     - Invoke this function with 2 variables.
     - Invoke this function with 1 variable only.
 
-3. Write a block of code to handle one of the most common Python exception errors. Select one of the common errors from the curriculum section on Python Exception handling. Have your code example uses the `try`,`except`, `else`, and `finally` components.
+17. Write a block of code to handle one of the most common Python exception errors. Select one of the common errors from the curriculum section on Python Exception handling. Have your code example uses the `try`,`except`, `else`, and `finally` components.
 
 <br>
 
