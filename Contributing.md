@@ -33,7 +33,7 @@ After you create an issue, the team will assign a priority to the issue, ensure 
 
 ## Select an issue
 
-Please review the issues on the [DAP Curriculum kanban board](https://github.com/orgs/savvy-coders/projects/3) and select an issue.
+Please review the issues on the [DAP Curriculum kanban board](https://scfsteam1.atlassian.net/jira/software/projects/DAP/boards/127) and select an issue.
 
 ### The columns in the kanban board are as follows:
 
