@@ -2,6 +2,8 @@
 
 In the Dap-Curriculum, under **/Section02/resources** you’ll find the following homework spreadsheet: **YourName_Week2Homework.xlsx**. You’ll be using this file to answer the following questions listed below. 
 
+**NOTE**: Input all values into specified cells and do NOT move already created values into different cells unless otherwise specified. 
+
 <br>
 
 #### Question 1: Student Roster Spreadsheet
@@ -103,34 +105,34 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
 11. Create a chart of your choosing, showcasing "Credit Card" and "Monthly Payment"
     - *HINT: to select multiple columns at a time use ctrl for Windows and command for MacOS*
     - *HINT: Use Recommended Charts*
-12. Create a chart of your choosing, showcasing "Credit Card", "Balance" & "Monthly Payment"
+12. Create another chart of your choosing, showcasing "Credit Card", "Balance" & "Monthly Payment"
 
 <br>
 
 #### Question 3: Pivot Table Homework
 
 1. <ins>Open the following sheet</ins>: "Expenses"
-2. Turn dataset into a Table 
+2. Turn entire dataset into a table (include all rows and columns)
     - *HINT: select entire table using: ctrl + shift + end*
-3. <ins>Create a Pivot Table using the following columns</ins>: 
+3. <ins>Then create a Pivot table by only selecting the following columns:</ins>: 
     - Tax Inclusive Amount
     - Payment Date
 4. <ins>Rename the new sheet as</ins>: Payments 
 **NOTE**: *The following instructions will all be in the "Payments" sheet*
 5. <ins>Under “Sum of Tax Inclusive Amount” column</ins>: Update amounts to include a dollar sign, two decimal points, and commas to separate thousand values (ex: $ 1,000.00)
-6. <ins>Change column B’s width to</ins>: 16
-7. <ins>In cell B3</ins>: Wrap text so that the column heading is condensed to one cell block. Then center the column heading.
-8. <ins>Under Rows label column</ins>: Filter the pivot table so that only payment dates on or after 1 January 2012 are displayed
-9. Add Bank Codes to the Columns
-10. <ins>Adjust all column widths in table to</ins>: 16
-11. <ins>Under the Design tab</ins>: Change the formatting style of the pivot table to “Light Blue, Pivot Style Medium 20”. 
+6. <ins>Under Rows label column</ins>: Filter the pivot table so that only payment dates on or after 1 January 2012 are displayed
+7. Add Bank Codes to the Columns
+8. <ins>For column headings<ins>:
+    - Adjust column widths to 16
+    - Wrap text and center
+9. <ins>Under the Design tab</ins>: Change the formatting style of the pivot table to “Light Blue, Pivot Style Medium 20”. If using the free online version, it is "Sky blue medium 20"
     - *Tip: Hover your mouse over the Pivot Table Styles in order to display a description for each of the pivot table styles*
-12. <ins>Create a Pivot Chart for the table above</ins>: 
+10. <ins>Create a Pivot Chart for the table above</ins>: 
     - Select [**Insert**] 
     - Select [**Pivot Charts**] 
     - Select a chart of your choice and press [**OK**]
     - Position and size your chart
-15. Save the workbook and compare your workbook to the solution that we've provided
+11. Save the workbook and compare your workbook to the solution that we've provided
 
 <br>
 
