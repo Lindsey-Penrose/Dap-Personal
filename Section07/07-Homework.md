@@ -46,7 +46,7 @@
 # Before moving on with the rest of the questions please set up the new database
 1. in SQLlite close any open DB
 2. file----> Open Database
-3. Choose SavvyCoders_SQLjoindb.db from the resource repository from this section in the curriculum
+3. Choose SavvyCoders_SQL_chargeDB.db from the resource repository from this section in the curriculum
 4. Make sure that you have 5 tables: 
     - dimDay 
     - dimFacility
