@@ -6,7 +6,7 @@
 
 #### Data Types:
 
-<ins>Use markdown formatting for the following questions</ins>: 
+<ins>Use markdown formatting for the following questions (e.g., bold lettering, bullet points, different font sizes, etc.)</ins>: 
 
 1. What is an algorithm?
 2. Variable names may not start with certain characters - name two.
