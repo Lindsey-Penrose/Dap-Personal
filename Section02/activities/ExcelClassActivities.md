@@ -21,10 +21,11 @@ NOTE: this steps must be repeated for the different spreadsheets we'll be workin
 Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 
 - Add title of “employee payroll” in A1
-- Add ‘first name’ in B3
-- Add ‘hourly wage’ in c3
-- Add ‘hours worked’ in d3
-- Add ‘pay’ in e3
+- Add 'Last Name' in cell A3
+- Add ‘First Name’ in B3
+- Add ‘Hourly Wage’ in c3
+- Add ‘Hours Worked’ in d3
+- Add ‘Pay’ in e3
 - Add today’s date in d1
 - Add the following names in cells A4 – A14:
   - Walker, Bell, Rogers, Hill, Abbott, Young, Hail, Miller, Little, Munnson, Taylor
@@ -45,7 +46,7 @@ Open a new spreadsheet (or add a new tab) and name/save it as ‘Payroll’
 
 1. Adjust the cells to read all text
 2. Format hourly wage in dollars and decimals
-3. Add cells to get the pay calculated
+3. Calculate the Pay column ensuring overtime hours are not included. *Formula Hint =IF(D4<=40, C4*D4, 40*C4)*
 4. Put your name in C1
 5. INSERT Column to right of Pay (f3) and label it “Overtime Hours”
 6. Calculate overtime hours
