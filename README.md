@@ -25,7 +25,7 @@ NOTE: Rise extension only applies to .ipynb files
 3. To start jupyter notebooks: In your terminal, navigate to the desired location in your local copy of the dap-curriculum. Then type the following command in the terminal: ```jupyter notebook```. Your web browser should open up a window with the current directory. Choose the file you are looking to open. 
 4. Once you open the file in jupyter notebook, You will have an icon (see below) on your jupyter notebook file. This icon is the icon you press to “view slideshow.” 
 
-<img src="images/riseimage_1.png">
+<img src="images/readme/riseimage_1.png">
 
 5. Below is the first slide of 3.1 lesson in the presentation mode: 
     1. This button on the image will take you out of presentation mode 
@@ -33,7 +33,7 @@ NOTE: Rise extension only applies to .ipynb files
     3. You can use the arrows to navigate if you would like. You may see an arrow pointing down and that indicates a “sub-slide” or child-slide
     4. To view the speaker notes presentation window press your “t” key for this to appear.
 
-<img src = "images/riseimage_2.png">
+<img src = "images/readme/riseimage_2.png">
 
 
 
