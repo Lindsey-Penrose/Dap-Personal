@@ -88,16 +88,6 @@ Please refer to the Syllabus for Capstone requirements.
 
 1.  Go to your Homework repository on GitHub
 
-1.  Create Pull Request to merge the development branch into master
-
-1.  Click on the green Compare & pull request button in the development had recent it pushed message
-
-    > If there is no **compare & pull** request button, watch the video of tonight's class to see how to create a Pull request from the Pull requests tab.
-
-1.  On the page you're redirected to, under Open a pull request make sure that the base dropdown has the `master` or `main` branch selected and that compare dropdown has your `development` branch selected.
-1.  Leave a comment and click **Create pull request**
-1.  On the next page, click **Merge pull request** and then **Confirm merge**
-1.  Go back to the main page of your Homework repository
 1. Copy the URL of that page this should look something like:
 
     [https://github.com/yourUserName/Homework](https://github.com/yourUserName/Homework)

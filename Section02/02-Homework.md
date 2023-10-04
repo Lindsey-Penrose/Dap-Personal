@@ -3,7 +3,6 @@
 In the Dap-Curriculum, under **/Section02/resources** you’ll find the following homework spreadsheet: **YourName_Week2Homework.xlsx**. You’ll be using this file to answer the following questions listed below. 
 
 **NOTE**: Input all values into specified cells and do NOT move already created values into different cells unless otherwise specified. 
-
 <br>
 
 #### Question 1: Student Roster Spreadsheet
@@ -59,7 +58,7 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
 - MODE
 - MEDIAN
 - COUNT
-9. **In cells C14-C20 and cells D14-D20**: <ins>Calculate the MIN, MAX, AVG, MODE and MEDIAN for the:</ins> "Age" and "Grade" columns
+9. **In cells C16-C20 and cells D16-D20**: <ins>Calculate the MIN, MAX, AVG, MODE and MEDIAN for the:</ins> "Age" and "Grade" columns
 10. **In cell B21**: <ins>Calculate COUNT for the:</ins> "Student Name" column
 11. Customize and format to your choosing
 
@@ -104,6 +103,7 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
     - *HINT: divide the Total Loan Amount by the number of Months*
 11. Create a chart of your choosing, showcasing "Credit Card" and "Monthly Payment"
     - *HINT: to select multiple columns at a time use ctrl for Windows and command for MacOS*
+    - *HINT: You can also highlight the entire table, select the chart type, and then filter the columns you want to use*
     - *HINT: Use Recommended Charts*
 12. Create another chart of your choosing, showcasing "Credit Card", "Balance" & "Monthly Payment"
 
@@ -112,16 +112,18 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
 #### Question 3: Pivot Table Homework
 
 1. <ins>Open the following sheet</ins>: "Expenses"
-2. Turn entire dataset into a table (include all rows and columns)
+2. Turn entire dataset into a table (include all rows and columns except for *row 1 Expenses*: The range for the table should be $A$2:$I$210)
     - *HINT: select entire table using: ctrl + shift + end*
-3. <ins>Then create a Pivot table by only selecting the following columns:</ins>: 
-    - Tax Inclusive Amount
-    - Payment Date
+3. <ins>Create a Pivot table</ins>: 
 4. <ins>Rename the new sheet as</ins>: Payments 
 **NOTE**: *The following instructions will all be in the "Payments" sheet*
-5. <ins>Under “Sum of Tax Inclusive Amount” column</ins>: Update amounts to include a dollar sign, two decimal points, and commas to separate thousand values (ex: $ 1,000.00)
-6. <ins>Under Rows label column</ins>: Filter the pivot table so that only payment dates on or after 1 January 2012 are displayed
-7. Add Bank Codes to the Columns
+5. <ins>Pivot table setup</ins>:
+    - The Rows should include the Payment Date field
+    - The Values will include the Tax Inclusive Amount field
+        - *HINT: Ensure this is set as Sum of Tax Inclusive Amount*
+    - The Columns will include the Bank Code field
+6. <ins>Under “Sum of Tax Inclusive Amount” column</ins>: Update amounts to include a dollar sign, two decimal points, and commas to separate thousand values (ex: $ 1,000.00)
+7. <ins>Under Rows label column</ins>: Filter the pivot table so that only payment dates on or after 1 January 2012 are displayed
 8. <ins>For column headings<ins>:
     - Adjust column widths to 16
     - Wrap text and center
@@ -132,7 +134,6 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
     - Select [**Pivot Charts**] 
     - Select a chart of your choice and press [**OK**]
     - Position and size your chart
-11. Save the workbook and compare your workbook to the solution that we've provided
 
 <br>
 
