@@ -2,12 +2,13 @@
 
 ![DAP User Persona Mural Board](images/Mural_Board.png)
 
-- Go to Mural.co and create an account for yourself and login.
-- Open the following link: [DAP User Persona Template](https://app.mural.co/template/1a3fb2d5-7325-4f5f-9109-10e19b0c5b38/f9d1a625-f5b2-4a9a-ad2b-bfd5c418adad)
+- Go to Mural.co, create an account, and then login.
+- Open the following link to the assignment template: [DAP User Persona Template](https://app.mural.co/template/1a3fb2d5-7325-4f5f-9109-10e19b0c5b38/f9d1a625-f5b2-4a9a-ad2b-bfd5c418adad)
 - Select **New Mural from Template**
 - Select **Create**
-- Name it specific to your capstone so it’s not listed as “untitled mural” (Ex. "Grimshaw - April Capstone User Persona")
-- When you are finished click the share button and set permissions so that anyone can view - copy link that is generated and add that into your “Capstone” repo.
+- Rename the newly created mural board from “Untitled Mural” to "Last Name - Cohort Capstone User Persona" (Ex. "Grimshaw - April Capstone User Persona")
+- Follow the instructions on the Mural Board and complete the assignment.
+- When you are finished click the Share button and set permissions so that anyone can view your Mural Board. Copy the Share link that is generated and add that into your “Capstone” repo.
 
 <br>
 
