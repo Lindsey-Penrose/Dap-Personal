@@ -13,7 +13,7 @@
 <br>
 
 #### When done with homework:
-- **Due Date**: Monday of week 4 (1/29) before class
+- **Due Date**: Monday of week 4 before class
 - Make sure your homework file is well named
 - Add the homework to your Capstone repo
 - Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
