@@ -1,0 +1,21 @@
+# Mural Board Assignment
+
+![DAP User Persona Mural Board](images/Mural_Board.png)
+
+- Go to Mural.co and create an account for yourself and login.
+- Open the following link: [DAP User Persona Template](https://app.mural.co/template/1a3fb2d5-7325-4f5f-9109-10e19b0c5b38/f9d1a625-f5b2-4a9a-ad2b-bfd5c418adad)
+- Select **New Mural from Template**
+- Select **Create**
+- Name it specific to your capstone so it’s not listed as “untitled mural” (Ex. "Grimshaw - April Capstone User Persona")
+- When you are finished click the share button and set permissions so that anyone can view - copy link that is generated and add that into your “Capstone” repo.
+
+<br>
+
+#### When done with homework:
+- **Due Date**: Monday of week 4 (1/29) before class
+- Make sure your homework file is well named
+- Add the homework to your Capstone repo
+- Use  `git add .`, `git commit -m "message"`, and `git push` to upload your homework changes to GitHub in the cloud
+- Create a JIRA ticket to indicate that your Homework is ready for review:
+    - <ins> In the "Summary" box</ins>: Include First Name and Last Initial, plus a short description in the Summary box (Ex: Jane D. Week # Homework Complete)
+    - <ins> In the "Description" box</ins>: Include GitHub repo url 
