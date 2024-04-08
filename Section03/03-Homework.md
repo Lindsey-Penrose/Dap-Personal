@@ -18,7 +18,7 @@
 
 <ins>Open a code cell in your Jupyter Notebook and write the following code</ins>:
 
-6. Write a multi-line comment with your name, favorite food, and dream job on 3 different lines
+6. Write a multi-line string with your name, favorite food, and dream job on 3 different lines
 7. Assign 5 different data types to 5 different variables. At least one datatype must be a string  
     - Print the length of your string
     - Print the index value of the 4th character in your string
