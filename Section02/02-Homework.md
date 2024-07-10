@@ -129,6 +129,7 @@ In the Dap-Curriculum, under **/Section02/resources** you’ll find the followin
     - Wrap text and center
 9. <ins>Under the Design tab</ins>: Change the formatting style of the pivot table to “Light Blue, Pivot Style Medium 20”. If using the free online version, it is "Sky blue medium 20"
     - *Tip: Hover your mouse over the Pivot Table Styles in order to display a description for each of the pivot table styles*
+    - If this color is not found change the formatting stye to any option that includes 'blue'
 10. <ins>Create a Pivot Chart for the table above</ins>: 
     - Select [**Insert**] 
     - Select [**Pivot Charts**] 
